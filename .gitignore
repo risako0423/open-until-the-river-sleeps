@@ -216,3 +216,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# 玩家本地存档不入库
+river_save.json
+river_save*.json
