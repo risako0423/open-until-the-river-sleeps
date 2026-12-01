@@ -1,0 +1,1770 @@
+{
+ "save_version": 1,
+ "config_revision": 116,
+ "content_mode": "full_game",
+ "rng": {
+  "seed": 1291564285,
+  "state": 836399606,
+  "calls": 117
+ },
+ "game_state": "playing",
+ "world": {
+  "restaurant_name": "问津渡口",
+  "opening_prologue_completed": true,
+  "first_day_forced_open_completed": true,
+  "absolute_day": 4,
+  "season": "autumn",
+  "season_day": 4,
+  "year": 1,
+  "current_weather_group": "rainy",
+  "current_weather_detail": "autumn_rain",
+  "current_morning_card_id": "autumn_rain_and_rice_cake",
+  "current_action": "explore",
+  "current_map": "buxizhou",
+  "phase": "collection",
+  "pending_interaction": null,
+  "previous_weather_group": "not_rainy"
+ },
+ "economy": {
+  "cash": 273,
+  "pending_sale": [],
+  "today": {
+   "planned_party_count": null,
+   "guest_party_count": 0,
+   "named_guest_party_count": 0,
+   "no_order_party_count": 0,
+   "generic_passerby_party_count": 0,
+   "ordinary_dish_order_count": 0,
+   "dishes_ordered": [],
+   "ordinary_dish_profit": 0,
+   "special_dish_profit": 0,
+   "special_dish_free_count": 0,
+   "junk_sale_revenue": 0,
+   "lamp_oil_cost": 0,
+   "lamp_oil_waived": false,
+   "net_cashflow": 0,
+   "settlement_completed": false,
+   "gift_offered": false,
+   "last_scene_guest_left": false,
+   "service": null
+  }
+ },
+ "inventory": {
+  "ingredients": {
+   "immortal_book_page": 2,
+   "rain_mushroom": 3,
+   "jade_immortal_scale": 2
+  },
+  "event_items": {},
+  "keepsakes": {},
+  "kept": {},
+  "pending_water_crossing_departures": [],
+  "kept_for_guest": {},
+  "shelf": [
+   {
+    "id": "water_script_stone",
+    "day": 2
+   },
+   {
+    "id": "river_map_bone",
+    "day": 2
+   }
+  ]
+ },
+ "unlocks": {
+  "ordinary_dish_unlocked_ids": [
+   "beggars_chicken",
+   "blanched_seasonal_vegetables",
+   "broccoli_with_brown_mushrooms",
+   "chestnut_braised_chicken",
+   "chilled_cucumber_salad",
+   "four_joy_meatballs",
+   "lamb_stew_with_white_radish",
+   "red_bean_peanut_congee",
+   "rock_sugar_stewed_snow_pear",
+   "scallion_oil_taro",
+   "shepherds_purse_tofu_soup",
+   "shredded_pork_with_green_peppers",
+   "sichuan_boiled_pork_slices",
+   "spring_bamboo_shoots_with_beef",
+   "steamed_sea_bass",
+   "sweet_fermented_rice_dumplings",
+   "tomato_chicken_meatball_soup",
+   "winter_bamboo_shoots_with_cured_pork",
+   "yam_wood_ear_lily_bulb_stir_fry"
+  ],
+  "special_recipe_unlocked_ids": [
+   "honey_glazed_ham"
+  ],
+  "pending_dish_unlocks": []
+ },
+ "codex": {
+  "items": {
+   "immortal_book_page": {
+    "seen": true,
+    "collected": true,
+    "price_unlocked": false,
+    "first_day": 2,
+    "first_season": "autumn",
+    "encounter_count": 2,
+    "collect_count": 2,
+    "consecutive_pass_count": 0,
+    "last_collection_outcome": "collected",
+    "season_changed_since_last_encounter": 0,
+    "last_seen_season_index": 0,
+    "season_collects": {
+     "0": 2
+    }
+   },
+   "water_script_stone": {
+    "seen": true,
+    "collected": true,
+    "price_unlocked": true,
+    "first_day": 2,
+    "first_season": "autumn",
+    "encounter_count": 1,
+    "collect_count": 1,
+    "consecutive_pass_count": 0,
+    "last_collection_outcome": "collected",
+    "season_changed_since_last_encounter": 0,
+    "last_seen_season_index": 0,
+    "season_collects": {
+     "0": 1
+    }
+   },
+   "rain_mushroom": {
+    "seen": true,
+    "collected": true,
+    "price_unlocked": false,
+    "first_day": 2,
+    "first_season": "autumn",
+    "encounter_count": 2,
+    "collect_count": 2,
+    "consecutive_pass_count": 0,
+    "last_collection_outcome": "collected",
+    "season_changed_since_last_encounter": 0,
+    "last_seen_season_index": 0,
+    "season_collects": {
+     "0": 2
+    }
+   },
+   "calmheart_agate": {
+    "seen": true,
+    "collected": true,
+    "price_unlocked": true,
+    "first_day": 2,
+    "first_season": "autumn",
+    "encounter_count": 2,
+    "collect_count": 2,
+    "consecutive_pass_count": 0,
+    "last_collection_outcome": "collected",
+    "season_changed_since_last_encounter": 0,
+    "last_seen_season_index": 0,
+    "season_collects": {
+     "0": 2
+    }
+   },
+   "river_map_bone": {
+    "seen": true,
+    "collected": true,
+    "price_unlocked": true,
+    "first_day": 2,
+    "first_season": "autumn",
+    "encounter_count": 1,
+    "collect_count": 1,
+    "consecutive_pass_count": 0,
+    "last_collection_outcome": "collected",
+    "season_changed_since_last_encounter": 0,
+    "last_seen_season_index": 0,
+    "season_collects": {
+     "0": 1
+    }
+   },
+   "jade_immortal_scale": {
+    "seen": true,
+    "collected": true,
+    "price_unlocked": false,
+    "first_day": 4,
+    "first_season": "autumn",
+    "encounter_count": 1,
+    "collect_count": 1,
+    "consecutive_pass_count": 0,
+    "last_collection_outcome": "collected",
+    "season_changed_since_last_encounter": 0,
+    "last_seen_season_index": 0,
+    "season_collects": {
+     "0": 1
+    }
+   }
+  },
+  "left_objects": {
+   "mole_pinecone": {
+    "lifetime_received": 1,
+    "first_received_day": 3
+   }
+  },
+  "dishes_ever_cooked": [
+   "beggars_chicken",
+   "scallion_oil_taro",
+   "sichuan_boiled_pork_slices",
+   "red_bean_peanut_congee",
+   "steamed_sea_bass"
+  ],
+  "material_codex_first_discovery_by_item_id": {
+   "immortal_book_page": {
+    "item_id": "immortal_book_page",
+    "absolute_day": 2,
+    "season_instance_id": "0",
+    "source": "successful_collection"
+   },
+   "water_script_stone": {
+    "item_id": "water_script_stone",
+    "absolute_day": 2,
+    "season_instance_id": "0",
+    "source": "successful_collection"
+   },
+   "rain_mushroom": {
+    "item_id": "rain_mushroom",
+    "absolute_day": 2,
+    "season_instance_id": "0",
+    "source": "successful_collection"
+   },
+   "calmheart_agate": {
+    "item_id": "calmheart_agate",
+    "absolute_day": 2,
+    "season_instance_id": "0",
+    "source": "successful_collection"
+   },
+   "river_map_bone": {
+    "item_id": "river_map_bone",
+    "absolute_day": 2,
+    "season_instance_id": "0",
+    "source": "successful_collection"
+   },
+   "jade_immortal_scale": {
+    "item_id": "jade_immortal_scale",
+    "absolute_day": 4,
+    "season_instance_id": "0",
+    "source": "successful_collection"
+   }
+  },
+  "material_codex_unlocked_item_ids": [
+   "calmheart_agate",
+   "immortal_book_page",
+   "jade_immortal_scale",
+   "rain_mushroom",
+   "river_map_bone",
+   "water_script_stone"
+  ],
+  "dish_unlocked_pairs": {
+   "pair_051": {
+    "day": 2,
+    "source": "night_trial",
+    "category": "kitchen_disaster"
+   }
+  }
+ },
+ "guests": {
+  "mountain_road_workers": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "stone_person": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "peddler": {
+   "met": true,
+   "physical_arrival_count": 2,
+   "story_scene_progress_count": 2,
+   "last_appearance_open_day_index": 2,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": true,
+   "extra": {}
+  },
+  "old_farmer": {
+   "met": true,
+   "physical_arrival_count": 2,
+   "story_scene_progress_count": 1,
+   "last_appearance_open_day_index": 2,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": true,
+   "extra": {}
+  },
+  "retired_veteran": {
+   "met": true,
+   "physical_arrival_count": 2,
+   "story_scene_progress_count": 2,
+   "last_appearance_open_day_index": 2,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": true,
+   "extra": {
+    "signature_seen": "beggars_chicken",
+    "signature_meals": 2
+   }
+  },
+  "hiking_couple": {
+   "met": true,
+   "physical_arrival_count": 2,
+   "story_scene_progress_count": 1,
+   "last_appearance_open_day_index": 2,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": true,
+   "extra": {}
+  },
+  "person_from_river": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "mole_family": {
+   "met": true,
+   "physical_arrival_count": 1,
+   "story_scene_progress_count": 1,
+   "last_appearance_open_day_index": 2,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {
+    "signature_seen": "scallion_oil_taro",
+    "signature_meals": 1
+   }
+  },
+  "odd_eyed_cat_grandmother": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "wrong_door_mountain_spirit": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "abandoned_doll": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "radish_spirit": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "earth_god": {
+   "met": true,
+   "physical_arrival_count": 1,
+   "story_scene_progress_count": 1,
+   "last_appearance_open_day_index": 2,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": true,
+   "extra": {}
+  },
+  "poet": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "chess_old_men": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "song_dynasty_traveler": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "taoist": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "plein_air_students": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "well_dressed_hiking_lady": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "young_school_pair": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "laptop_hiker": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "flower_spirit_pair": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "consenting_photographer": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "night_shift_nurse": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "gift_shop_clerk": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "kite_father_daughter": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "solo_travel_grandmother": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "rookie_mountain_courier": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "cold_war_sisters": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "retired_harmonica_learner": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "empty_birdcage_walker": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "escaped_team_building_trio": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "traveling_projectionists": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "woman_clock_repairer": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "touring_opera_actor": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "off_duty_cooks": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "new_primary_teacher": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "unsuccessful_blind_date_friends": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "new_neighbor_young_family": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "laundry_shop_owner": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "house_carrying_snails": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "holiday_shadow": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "crow_collectors": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "mushroom_tour_group": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "branching_horn_young_dragon": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "teapot_and_teacup": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "hedgehog_tailor": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "holiday_octopus": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "tidy_dust_spirit": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "hive_buying_delegates": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "cold_sensitive_snowperson": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "hiking_four_friends": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "book_watchman": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "cloud_watching_youth": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "planetary_survey_team": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  },
+  "walnut_kingdom_queen": {
+   "met": false,
+   "physical_arrival_count": 0,
+   "story_scene_progress_count": 0,
+   "last_appearance_open_day_index": null,
+   "arc_stage": null,
+   "scene_bags": {},
+   "used_rumor_topic_ids": [],
+   "pending_one_time_scenes": [],
+   "last_interaction_summary": null,
+   "ever_paid_cash": false,
+   "extra": {}
+  }
+ },
+ "special_guests": {
+  "lonely_mineralogist": {
+   "met": true,
+   "recipe_granted": true,
+   "hosted_interaction_count": 0,
+   "story_complete": false,
+   "codex_complete": false,
+   "pending_first_arrival": false,
+   "post_completion_stage": null,
+   "post_completion_lines_used": [],
+   "post_completion_return_scheduled_season": null,
+   "ingredient_guarantee": {}
+  },
+  "fox_guest": {
+   "met": false,
+   "recipe_granted": false,
+   "hosted_interaction_count": 0,
+   "story_complete": false,
+   "codex_complete": false,
+   "pending_first_arrival": true,
+   "post_completion_stage": null,
+   "post_completion_lines_used": [],
+   "post_completion_return_scheduled_season": null,
+   "ingredient_guarantee": {}
+  },
+  "ji_chun": {
+   "met": false,
+   "recipe_granted": false,
+   "hosted_interaction_count": 0,
+   "story_complete": false,
+   "codex_complete": false,
+   "pending_first_arrival": false,
+   "post_completion_stage": null,
+   "post_completion_lines_used": [],
+   "post_completion_return_scheduled_season": null,
+   "ingredient_guarantee": {}
+  },
+  "smiling_mathematician": {
+   "met": false,
+   "recipe_granted": false,
+   "hosted_interaction_count": 0,
+   "story_complete": false,
+   "codex_complete": false,
+   "pending_first_arrival": false,
+   "post_completion_stage": null,
+   "post_completion_lines_used": [],
+   "post_completion_return_scheduled_season": null,
+   "ingredient_guarantee": {}
+  },
+  "sinkhole_explorer": {
+   "met": false,
+   "recipe_granted": false,
+   "hosted_interaction_count": 0,
+   "story_complete": false,
+   "codex_complete": false,
+   "pending_first_arrival": false,
+   "post_completion_stage": null,
+   "post_completion_lines_used": [],
+   "post_completion_return_scheduled_season": null,
+   "ingredient_guarantee": {}
+  },
+  "cloud_watching_youth": {
+   "met": false,
+   "recipe_granted": false,
+   "hosted_interaction_count": 0,
+   "story_complete": false,
+   "codex_complete": false,
+   "pending_first_arrival": false,
+   "post_completion_stage": null,
+   "post_completion_lines_used": [],
+   "post_completion_return_scheduled_season": null,
+   "ingredient_guarantee": {}
+  },
+  "planetary_survey_team": {
+   "met": false,
+   "recipe_granted": false,
+   "hosted_interaction_count": 0,
+   "story_complete": false,
+   "codex_complete": false,
+   "pending_first_arrival": false,
+   "post_completion_stage": null,
+   "post_completion_lines_used": [],
+   "post_completion_return_scheduled_season": null,
+   "ingredient_guarantee": {}
+  },
+  "walnut_kingdom_queen": {
+   "met": false,
+   "recipe_granted": false,
+   "hosted_interaction_count": 0,
+   "story_complete": false,
+   "codex_complete": false,
+   "pending_first_arrival": false,
+   "post_completion_stage": null,
+   "post_completion_lines_used": [],
+   "post_completion_return_scheduled_season": null,
+   "ingredient_guarantee": {}
+  }
+ },
+ "door_lamp": {
+  "mode": "on",
+  "lit_open_night_count": 2,
+  "first_prompt_answered": true,
+  "asked_season": "autumn",
+  "oil_nights": 3,
+  "oil_paid_total": 4,
+  "lit_seasons_completed": 0,
+  "echo_last_morning": 4,
+  "echo_pending_first": false,
+  "guest_echo_season": null,
+  "asked_season_instance": 0,
+  "asked_season_day": 1,
+  "lit_night_streak": 3,
+  "lifetime_last_night": 3,
+  "lifetime_lit_nights": 3,
+  "lifetime_milestones_done": [],
+  "guest_echo_season_instance": null,
+  "guest_echo_played_copy_ids": []
+ },
+ "restaurant": {
+  "open_days_since_last_exploration": 1,
+  "consecutive_open_calendar_days": 1,
+  "selected_menu_dish_ids": [],
+  "selected_special_dish_id": null,
+  "today_first_arrival_used": false,
+  "today_special_guest_advanced": false,
+  "today_pair_encounter_used": false,
+  "today_shape_quota_used": {
+   "quiet": 0,
+   "drop": 0
+  },
+  "pair_states": {
+   "peddler|retired_veteran": {
+    "next_scene_index": 1,
+    "consecutive_misses": 1,
+    "played": false
+   }
+  },
+  "queued_scenes": [],
+  "accounting_opener_last": {
+   "season": "1-autumn",
+   "open_day": 1
+  },
+  "last_profit_band": "small_profit",
+  "_pending_options": [
+   "open_restaurant",
+   "explore:buxizhou"
+  ],
+  "_pending_option_cards": [
+   {
+    "action": "open_restaurant",
+    "text": "开店（先付{open_cost}金）"
+   },
+   {
+    "action": "explore:buxizhou",
+    "text": "采集探险·不系洲（旅费50·账面需122）"
+   }
+  ]
+ },
+ "collection": {
+  "in_progress": true,
+  "trip_index": 2,
+  "map_visit_count": {
+   "buxizhou": 2
+  },
+  "map_player_names": {},
+  "pre_rolled": {
+   "encounters": [
+    {
+     "kind": "item",
+     "item_id": "jade_immortal_scale",
+     "quantity": 2,
+     "protected": true
+    },
+    {
+     "kind": "empty",
+     "protected": false
+    },
+    {
+     "kind": "item",
+     "item_id": "rain_mushroom",
+     "protected": false,
+     "quantity": 2
+    },
+    {
+     "kind": "item",
+     "item_id": "calmheart_agate",
+     "protected": false
+    },
+    {
+     "kind": "major_adventure",
+     "event_id": "buxizhou_river_dragon_shadow",
+     "protected": true
+    },
+    {
+     "kind": "item",
+     "item_id": "bridge_pine_resin",
+     "protected": false
+    },
+    {
+     "kind": "item",
+     "item_id": "duck_stone",
+     "protected": false
+    },
+    {
+     "kind": "item",
+     "item_id": "dusk_stone",
+     "protected": false
+    }
+   ],
+   "crack_reservation": null,
+   "rabbit_information_case_id": null,
+   "adventure_opening_line_id": null
+  },
+  "resolved_encounters": 4,
+  "basket": [
+   {
+    "item_id": "jade_immortal_scale",
+    "quantity": 2,
+    "slots": 1
+   },
+   {
+    "item_id": "rain_mushroom",
+    "quantity": 2,
+    "slots": 1
+   },
+   {
+    "item_id": "calmheart_agate",
+    "quantity": 1,
+    "slots": 1
+   }
+  ],
+  "end_reason": null,
+  "broadcast": {
+   "last_track": "basket",
+   "consecutive_silent_slots": 1,
+   "consecutive_sounding_slots": 0,
+   "used_copy_ids_this_trip": [
+    "不知名的水鸟贴江飞过。翅膀尖点了一下水面，涟漪扩散开来，它已经不见了。",
+    "篓子晃荡的声音闷了些。"
+   ],
+   "rare_override_used_this_trip": true
+  },
+  "trip_result": {
+   "sellable_junk_total_value": 117,
+   "count": 3,
+   "unpriced_count": 0
+  },
+  "wondrous_trip_days": [
+   2
+  ],
+  "major_adventure_consecutive_eligible_misses": 0,
+  "completed_major_adventure_event_ids": [
+   "buxizhou_rabbit_transformation"
+  ],
+  "encountered_major_adventure_event_ids": [
+   "buxizhou_rabbit_transformation"
+  ],
+  "trip_quote": {
+   "map_id": "buxizhou",
+   "fare": 50,
+   "lamp_oil_reserved": 2,
+   "next_open_reserve": 70,
+   "min_cash": 122,
+   "settled": false
+  },
+  "_departure_copy_id": "vine_slope_old_bamboo_leaves",
+  "_misses_before_roll": 0,
+  "scene": "underwater",
+  "island_seen_this_trip": false,
+  "island_pending": false,
+  "just_resubmerged": false,
+  "bonus_capacity": 0,
+  "bonus_beats": 0,
+  "rain_blessing_applied": false,
+  "successful_collections_this_trip": 3,
+  "last_successful_collection_this_trip": {
+   "item_id": "calmheart_agate",
+   "quantity": 1,
+   "basket_index": 2
+  },
+  "blessing_quantity_this_trip": 0,
+  "adventure_meet_counts": {
+   "buxizhou_rabbit_transformation": 1
+  },
+  "adventure_last_met_season_index": {
+   "buxizhou_rabbit_transformation": 0
+  }
+ },
+ "shuffle_bags": {
+  "_passerby_last": {
+   "one_person": "passerby_one_08"
+  },
+  "lamp_ask_autumn": {
+   "used": [
+    "lamp_ask_autumn_someone_walking"
+   ],
+   "cycle": 1,
+   "last": "lamp_ask_autumn_someone_walking"
+  },
+  "closing_ordinary": {
+   "used": [
+    "bowls_dry_on_bamboo_rack",
+    "last_mountain_light_sinks"
+   ],
+   "cycle": 1,
+   "last": "last_mountain_light_sinks"
+  },
+  "lamp_leave_on_autumn": {
+   "used": [
+    "lamp_on_autumn_fills_the_oil"
+   ],
+   "cycle": 1,
+   "last": "lamp_on_autumn_fills_the_oil"
+  },
+  "xiao_song_open_accounting": {
+   "used": [
+    "2"
+   ],
+   "cycle": 1,
+   "last": "2"
+  },
+  "morning_atmosphere_autumn_not_rainy": {
+   "used": [
+    "autumn_after_night_rain"
+   ],
+   "cycle": 1,
+   "last": "autumn_after_night_rain"
+  },
+  "_once_cards": {
+   "used": []
+  },
+  "morning_action_regular": {
+   "used": [
+    "warm_porridge_before_sleepiness",
+    "roasted_sweet_potato",
+    "bright_stones_dream"
+   ],
+   "cycle": 1,
+   "last": "bright_stones_dream"
+  },
+  "lamp_echo_lit": {
+   "used": [
+    "lamp_echo_lit_still_warm",
+    "lamp_echo_lit_wick_flower"
+   ],
+   "cycle": 1,
+   "last": "lamp_echo_lit_wick_flower"
+  },
+  "ledger_without_junk": {
+   "used": [
+    "0"
+   ],
+   "cycle": 1,
+   "last": "0"
+  },
+  "exploration_departure": {
+   "used": [
+    "mountain_still_asleep_to_ferry",
+    "vine_slope_old_bamboo_leaves"
+   ],
+   "cycle": 1,
+   "last": "vine_slope_old_bamboo_leaves"
+  },
+  "dusk_announcement_buxizhou": {
+   "used": [
+    "0"
+   ],
+   "cycle": 1,
+   "last": "0"
+  },
+  "exploration_homeward": {
+   "used": [
+    "gold_flecked_river_climb_home"
+   ],
+   "cycle": 1,
+   "last": "gold_flecked_river_climb_home"
+  },
+  "xiao_song_appraisal": {
+   "used": [
+    "2"
+   ],
+   "cycle": 1,
+   "last": "2"
+  },
+  "lamp_non_open_night": {
+   "used": [
+    "lamp_non_open_a_deng_refilled"
+   ],
+   "cycle": 1,
+   "last": "lamp_non_open_a_deng_refilled"
+  },
+  "collection_shelf_keep": {
+   "used": [
+    "shelf_keep_a_deng_lamp"
+   ],
+   "cycle": 1,
+   "last": "shelf_keep_a_deng_lamp"
+  },
+  "opening_transition": {
+   "used": [
+    "dew_on_windowsill"
+   ],
+   "cycle": 1,
+   "last": "dew_on_windowsill"
+  },
+  "compact_old_farmer": {
+   "used": [
+    "farmer_compact_dry_mud"
+   ],
+   "cycle": 1,
+   "last": "farmer_compact_dry_mud"
+  },
+  "compact_hiking_couple": {
+   "used": [
+    "hiking_couple_compact_strange_sound_or_wind"
+   ],
+   "cycle": 1,
+   "last": "hiking_couple_compact_strange_sound_or_wind"
+  },
+  "morning_atmosphere_autumn_rainy": {
+   "used": [
+    "autumn_rain_and_rice_cake"
+   ],
+   "cycle": 1,
+   "last": "autumn_rain_and_rice_cake"
+  },
+  "collection_shelf_morning": {
+   "used": [
+    "shelf_morning_push_in"
+   ],
+   "cycle": 1,
+   "last": "shelf_morning_push_in"
+  },
+  "rainy_morning_hint": {
+   "used": [
+    "rainy_hint_xiaosong_window"
+   ],
+   "cycle": 1,
+   "last": "rainy_hint_xiaosong_window"
+  },
+  "_map_seasonal": {
+   "autumn_scale_leaves@0": true
+  },
+  "_map_seasonal_done": {
+   "buxizhou/0": true
+  },
+  "rain_mushroom_regrown": {
+   "used": [
+    "2"
+   ],
+   "cycle": 1,
+   "last": "2"
+  }
+ },
+ "flags": {
+  "cash_band_b_rule_explained": false,
+  "last_day_notice_seen": false,
+  "xiao_song_junk_shop_joke_seen": false,
+  "xiao_song_item_reaction_seen": {
+   "immortal_book_page": true
+  },
+  "winter_strange_feather_discovered": false,
+  "winter_strange_feather_discovery_day": null,
+  "winter_strange_feather_followup_seen": false,
+  "autumn_first_jade_migration_notice_seen": true,
+  "second_jade_prompt_seen": false,
+  "scarf_prompt_seen": false,
+  "first_frost_prompt_seen": false,
+  "heard_temple_evergreen_tree_rumor": false,
+  "buxizhou_river_dragon_shadow_completed": false,
+  "buxizhou_bamboo_girl_event_completed": false,
+  "buxizhou_rabbit_transformation_completed": true,
+  "ingredient_sale_hint_shown_this_cash_dip": false,
+  "shelf_tight_cash_said_this_dip": false,
+  "special_recipe_grant_hint_seen": true
+ },
+ "world_events": {
+  "jade_immortal_migration": {
+   "selected_schedule_id": "pattern_b",
+   "first_notice_day": 3,
+   "occurrences_per_autumn": 2,
+   "resolved_occurrences": [
+    {
+     "day": 4,
+     "player_present": true,
+     "reward_granted": true
+    }
+   ],
+   "opened": true,
+   "pending": 1
+  }
+ },
+ "delayed_effects": [],
+ "banquet": {
+  "offered": false,
+  "accepted": false,
+  "day": null,
+  "done": false,
+  "offer_year": null,
+  "years_used": []
+ },
+ "totals": {
+  "open_day_count": 2,
+  "explore_day_count": 1,
+  "rest_day_count": 0,
+  "max_open_streak": 1,
+  "guest_party_count": 11,
+  "special_guest_visit_count": 1,
+  "no_order_party_count": 1,
+  "dishes_served": 13,
+  "full_scenes_rendered": 8,
+  "gift_payment_count": 1,
+  "keepsake_instances_received": 1,
+  "item_departures": 0,
+  "pass_count": 0,
+  "forgone_junk_value": 0,
+  "signature_dish_orders": 3
+ },
+ "yearbook": {
+  "closed_years": {},
+  "current": {
+   "year": 1,
+   "start_day": 1,
+   "coverage_start_day": 1,
+   "partial": false,
+   "baseline": {
+    "totals": {},
+    "met_ids": [],
+    "recipe_ids": [],
+    "items": {}
+   },
+   "max_open_streak": 1
+  }
+ },
+ "seasonbook": {
+  "closed_seasons": {},
+  "current": {
+   "season_instance_id": "0",
+   "season": "autumn",
+   "year": 1,
+   "content_mode": "full_game",
+   "start_day": 1,
+   "coverage_start_day": 1,
+   "baseline_complete": true,
+   "baseline": {
+    "materials": [],
+    "recipes": [],
+    "guests": [],
+    "keepsakes": []
+   }
+  }
+ },
+ "shop": {
+  "repaired_project_ids": [],
+  "repaired_day": {},
+  "repair_used_seasons": [],
+  "session_done_seasons": [],
+  "open": null,
+  "first_intro_seen": false,
+  "pending_reveals": [],
+  "reached_milestones": [],
+  "pending_milestones": [],
+  "display_option": {},
+  "giver_seen": [],
+  "overnight_index": 0,
+  "mention_pending_guaranteed": [],
+  "mention_said": [],
+  "mention_count_by_day": {},
+  "mention_queue": {},
+  "echo_last_morning": null
+ },
+ "codex_reports": {
+  "season_start": {
+   "0": {
+    "dishes": [],
+    "materials": [],
+    "guests_met": 0
+   }
+  },
+  "reported": [],
+  "reports": {}
+ },
+ "menu_variety": {
+  "snapshots": [
+   {
+    "i": 1,
+    "dishes": [
+     "beggars_chicken",
+     "steamed_sea_bass",
+     "sichuan_boiled_pork_slices",
+     "red_bean_peanut_congee",
+     "scallion_oil_taro"
+    ],
+    "new": false,
+    "special": false
+   },
+   {
+    "i": 2,
+    "dishes": [
+     "beggars_chicken",
+     "steamed_sea_bass",
+     "sichuan_boiled_pork_slices",
+     "red_bean_peanut_congee",
+     "scallion_oil_taro"
+    ],
+    "new": false,
+    "special": false
+   }
+  ],
+  "ever_listed": [
+   "beggars_chicken",
+   "steamed_sea_bass",
+   "sichuan_boiled_pork_slices",
+   "red_bean_peanut_congee",
+   "scallion_oil_taro"
+  ],
+  "last_new_open_day": null,
+  "last_line_open_day": null,
+  "last_by_guest": {},
+  "today_open_day": null
+ },
+ "menu_listing_counts": {
+  "_days": [
+   1,
+   3
+  ],
+  "beggars_chicken": 2,
+  "steamed_sea_bass": 2,
+  "sichuan_boiled_pork_slices": 2,
+  "red_bean_peanut_congee": 2,
+  "scallion_oil_taro": 2
+ },
+ "acquaintance": {
+  "trail_ids": [],
+  "pending_intro_ids": [],
+  "trip_tx": {
+   "2": null
+  },
+  "bootstrap_done": true
+ },
+ "peddler_shop": {
+  "last_visit_season_instance": 0,
+  "pending": null,
+  "purchases": []
+ },
+ "peddler_loan": {
+  "ask_count": 0,
+  "year_plans": {
+   "1": {
+    "active": true,
+    "start_day": 7,
+    "asked": false
+   }
+  },
+  "next_repeat_copy_index": 0,
+  "lent": false,
+  "outstanding": false,
+  "repaid": false,
+  "loan_day": null,
+  "loan_season_index": null,
+  "referred_wedding_held": false,
+  "referred_failed": false
+ },
+ "research": {
+  "resolved_pair_ids": [
+   "pair_051",
+   "pair_004"
+  ],
+  "records": {
+   "pair_051": {
+    "day": 2,
+    "source": "night_trial",
+    "category": "kitchen_disaster",
+    "recipe_id": null,
+    "cooked": true
+   },
+   "pair_004": {
+    "day": 3,
+    "source": "guest_grant",
+    "category": "formal_good",
+    "recipe_id": "honey_glazed_ham",
+    "cooked": false
+   }
+  },
+  "trial_day": 3,
+  "trials_used": 0,
+  "prompted_pair_ids": [
+   "pair_051"
+  ],
+  "rules_seen": true,
+  "closed_day": null,
+  "step": null,
+  "first": null,
+  "second": null,
+  "done_day": 2
+ },
+ "explorer": {
+  "explorer_store_stage": 0,
+  "explorer_store_visit_count": 0,
+  "explorer_recipe_draft_received": false,
+  "explorer_trial_results_seen": [],
+  "explorer_duck_recipe_unlocked": false,
+  "explorer_invitation_pending": false,
+  "explorer_star_sand_given": false,
+  "explorer_current_visit_transaction": null,
+  "gift_declined_season": null,
+  "invite_offered": false,
+  "season_visited": null,
+  "first_open_season": null
+ },
+ "status_snapshot": {
+  "lines": {
+   "库存": "仙人书×2、雨菇×1",
+   "博古架：": "博古架：水文石、江纹骨（2/3）",
+   "地图：": "不系洲",
+   "店面：": "店面：已修好0/8处"
+  }
+ },
+ "appraisal": {
+  "state": {},
+  "first_session_done": false,
+  "first_departure_done": false,
+  "session": null,
+  "retired": []
+ },
+ "shelf_record": {
+  "used": true,
+  "hint_trips": 1,
+  "log": [
+   {
+    "id": "water_script_stone",
+    "day": 2
+   },
+   {
+    "id": "river_map_bone",
+    "day": 2
+   }
+  ],
+  "morning_day": 4
+ },
+ "walker": {
+  "walker_visit_count": 0,
+  "walker_friendship_established": false,
+  "walker_third_visit_choice": null,
+  "walker_eaten_main_dish_ids": [],
+  "walker_heard_legend_ids": [],
+  "walker_repeat_copy_bag": [],
+  "walker_current_visit_transaction": null,
+  "walker_pilot_contact_received": false,
+  "wait": 0,
+  "wait_stage": null,
+  "last_counted_open_day": null,
+  "season_visited": null,
+  "first_open_season": null
+ },
+ "route_guide": {
+  "four_friends_forest": {
+   "stage": 1,
+   "wait": 1,
+   "last_counted_open_day": 2
+  },
+  "taoist_cloud_mountain": {
+   "stage": null,
+   "wait": 0,
+   "last_counted_open_day": null
+  }
+ }
+}
