@@ -4,84 +4,94 @@
  "content_mode": "full_game",
  "rng": {
   "seed": 1291564285,
-  "state": 636999715,
-  "calls": 206
+  "state": 2133706943,
+  "calls": 378
  },
  "game_state": "playing",
  "world": {
   "restaurant_name": "问津渡口",
   "opening_prologue_completed": true,
   "first_day_forced_open_completed": true,
-  "absolute_day": 6,
-  "season": "autumn",
+  "absolute_day": 12,
+  "season": "winter",
   "season_day": 6,
   "year": 1,
   "current_weather_group": "rainy",
-  "current_weather_detail": "continuous_autumn_rain",
-  "current_morning_card_id": "autumn_rice_paper_mountains",
-  "current_action": "explore",
+  "current_weather_detail": "sleet",
+  "current_morning_card_id": "winter_sleet_handful_of_salt",
+  "current_action": "open_restaurant",
   "current_map": "buxizhou",
   "phase": "day_end",
   "pending_interaction": null,
   "previous_weather_group": "not_rainy"
  },
  "economy": {
-  "cash": 242,
-  "pending_sale": [
-   {
-    "kind": "item",
-    "id": "jade_horn",
-    "quantity": 1
-   },
-   {
-    "kind": "item",
-    "id": "quicksand_chalcedony",
-    "quantity": 1
-   },
-   {
-    "kind": "item",
-    "id": "cloud_jade",
-    "quantity": 1
-   },
-   {
-    "kind": "item",
-    "id": "night_spike_fruit",
-    "quantity": 1
-   },
-   {
-    "kind": "item",
-    "id": "calmheart_agate",
-    "quantity": 1
-   }
-  ],
+  "cash": 342,
+  "pending_sale": [],
   "today": {
-   "planned_party_count": null,
-   "guest_party_count": 0,
-   "named_guest_party_count": 0,
+   "planned_party_count": 3,
+   "guest_party_count": 3,
+   "named_guest_party_count": 3,
    "no_order_party_count": 0,
    "generic_passerby_party_count": 0,
-   "ordinary_dish_order_count": 0,
-   "dishes_ordered": [],
-   "ordinary_dish_profit": 0,
-   "special_dish_profit": 0,
+   "ordinary_dish_order_count": 6,
+   "dishes_ordered": [
+    "winter_bamboo_shoots_with_cured_pork",
+    "four_joy_meatballs",
+    "red_bean_peanut_congee",
+    "lamb_stew_with_white_radish",
+    "lamb_stew_with_white_radish",
+    "red_bean_peanut_congee"
+   ],
+   "ordinary_dish_profit": 58,
+   "special_dish_profit": 10,
    "special_dish_free_count": 0,
-   "junk_sale_revenue": 0,
+   "junk_sale_revenue": 2,
    "lamp_oil_cost": 2,
    "lamp_oil_waived": false,
-   "net_cashflow": -52,
+   "net_cashflow": -2,
    "settlement_completed": true,
    "gift_offered": false,
    "last_scene_guest_left": false,
-   "service": null,
-   "_homeward_text": "山路暗下来了，树影叠着树影，分不清是叶子还是夜。你加紧了脚步。",
-   "trip_fare": 50
+   "service": {
+    "names": [
+     "mountain_road_workers",
+     "old_farmer",
+     "mole_family"
+    ],
+    "paired": [],
+    "index": 3,
+    "cap": 3,
+    "target": 3,
+    "full": [
+     "三人点了冬笋炒腊肉、四喜丸子、红豆花生粥和白萝卜炖羊肉。菜还没齐，一个摸了摸桌角，另一个立刻说：“先吃饭。”他便把手收回来。第三个往桌底看了一眼，也坐正了。\n吃完，一个想起来：“我们在云雾山修过一段路，石缝里垂下来一种长豆荚，像琴弦。山上的老乡拿它卤，一卤一大锅。”另两个点头：“下饭。”\n【菜品图鉴 · 听说过：山卤双鲜 —— 好像要用云雾山石缝里垂下来的长豆荚】\n三个人把冬笋和腊肉分得干干净净。一个说：“下回还来。”另一个说行；第三个已经把空盘往桌中间摞好：“这个也顺手。”",
+     "天刚亮，门就开了。\n他今天吃完白萝卜炖羊肉走了，你收拾门口那张桌子， 地上有几块干了的泥巴。 你扫的时候看了一眼——今天的泥是红的。 上回是黄的。",
+     "又从地板缝里钻出来了。点了红豆花生粥，还是分了很久。 走之前，最小的那只在地板缝边上放下一颗松果，摆正了，才钻下去。"
+    ],
+    "compact": [],
+    "emitted": 3,
+    "explorer_kind": null,
+    "walker_due": false
+   },
+   "open_cost_prepaid": 70,
+   "rain_party_target_before_halving": 5,
+   "walker_due": false,
+   "special_random_rolled": true,
+   "first_arrival_ids": [],
+   "favorite_hint_said": true,
+   "paid_ordinary_servings": 5,
+   "_last_served": {
+    "gid": "mole_family",
+    "scene_id": "returns_through_floor_with_pinecone",
+    "full": true
+   },
+   "gear_offer_night": true
   }
  },
  "inventory": {
   "ingredients": {
-   "immortal_book_page": 3,
-   "rain_mushroom": 3,
-   "jade_immortal_scale": 3
+   "immortal_book_page": 1,
+   "rain_mushroom": 3
   },
   "event_items": {},
   "keepsakes": {
@@ -128,7 +138,10 @@
    "sweet_fermented_rice_dumplings",
    "tomato_chicken_meatball_soup",
    "winter_bamboo_shoots_with_cured_pork",
-   "yam_wood_ear_lily_bulb_stir_fry"
+   "yam_wood_ear_lily_bulb_stir_fry",
+   "osmanthus_yam_sticks",
+   "nanjing_salted_duck",
+   "lotus_root_pork_rib_soup"
   ],
   "special_recipe_unlocked_ids": [
    "honey_glazed_ham",
@@ -161,14 +174,15 @@
     "price_unlocked": true,
     "first_day": 2,
     "first_season": "autumn",
-    "encounter_count": 1,
-    "collect_count": 1,
+    "encounter_count": 2,
+    "collect_count": 2,
     "consecutive_pass_count": 0,
     "last_collection_outcome": "collected",
-    "season_changed_since_last_encounter": 0,
-    "last_seen_season_index": 0,
+    "season_changed_since_last_encounter": 1,
+    "last_seen_season_index": 1,
     "season_collects": {
-     "0": 1
+     "0": 1,
+     "1": 1
     }
    },
    "rain_mushroom": {
@@ -177,14 +191,15 @@
     "price_unlocked": false,
     "first_day": 2,
     "first_season": "autumn",
-    "encounter_count": 3,
-    "collect_count": 2,
-    "consecutive_pass_count": 1,
-    "last_collection_outcome": "passed",
-    "season_changed_since_last_encounter": 0,
-    "last_seen_season_index": 0,
+    "encounter_count": 4,
+    "collect_count": 3,
+    "consecutive_pass_count": 0,
+    "last_collection_outcome": "collected",
+    "season_changed_since_last_encounter": 1,
+    "last_seen_season_index": 1,
     "season_collects": {
-     "0": 2
+     "0": 2,
+     "1": 1
     },
     "_passed_once": true
    },
@@ -242,14 +257,15 @@
     "price_unlocked": true,
     "first_day": 4,
     "first_season": "autumn",
-    "encounter_count": 1,
-    "collect_count": 1,
+    "encounter_count": 2,
+    "collect_count": 2,
     "consecutive_pass_count": 0,
     "last_collection_outcome": "collected",
-    "season_changed_since_last_encounter": 0,
-    "last_seen_season_index": 0,
+    "season_changed_since_last_encounter": 1,
+    "last_seen_season_index": 1,
     "season_collects": {
-     "0": 1
+     "0": 1,
+     "1": 1
     }
    },
    "duck_stone": {
@@ -290,14 +306,15 @@
     "price_unlocked": true,
     "first_day": 6,
     "first_season": "autumn",
-    "encounter_count": 1,
-    "collect_count": 1,
+    "encounter_count": 2,
+    "collect_count": 2,
     "consecutive_pass_count": 0,
     "last_collection_outcome": "collected",
-    "season_changed_since_last_encounter": 0,
-    "last_seen_season_index": 0,
+    "season_changed_since_last_encounter": 1,
+    "last_seen_season_index": 1,
     "season_collects": {
-     "0": 1
+     "0": 1,
+     "1": 1
     }
    },
    "cloud_jade": {
@@ -331,11 +348,43 @@
     "season_collects": {
      "0": 1
     }
+   },
+   "fish_eye_stone": {
+    "seen": true,
+    "collected": true,
+    "price_unlocked": true,
+    "first_day": 9,
+    "first_season": "winter",
+    "encounter_count": 1,
+    "collect_count": 1,
+    "consecutive_pass_count": 0,
+    "last_collection_outcome": "collected",
+    "season_changed_since_last_encounter": 0,
+    "last_seen_season_index": 1,
+    "season_collects": {
+     "1": 1
+    }
+   },
+   "amethyst": {
+    "seen": true,
+    "collected": true,
+    "price_unlocked": true,
+    "first_day": 9,
+    "first_season": "winter",
+    "encounter_count": 1,
+    "collect_count": 1,
+    "consecutive_pass_count": 0,
+    "last_collection_outcome": "collected",
+    "season_changed_since_last_encounter": 0,
+    "last_seen_season_index": 1,
+    "season_collects": {
+     "1": 1
+    }
    }
   },
   "left_objects": {
    "mole_pinecone": {
-    "lifetime_received": 2,
+    "lifetime_received": 3,
     "first_received_day": 3
    },
    "students_forgotten_drawing_board": {
@@ -348,7 +397,11 @@
    "scallion_oil_taro",
    "sichuan_boiled_pork_slices",
    "red_bean_peanut_congee",
-   "steamed_sea_bass"
+   "steamed_sea_bass",
+   "lamb_stew_with_white_radish",
+   "winter_bamboo_shoots_with_cured_pork",
+   "chestnut_braised_chicken",
+   "four_joy_meatballs"
   ],
   "material_codex_first_discovery_by_item_id": {
    "immortal_book_page": {
@@ -422,13 +475,27 @@
     "absolute_day": 6,
     "season_instance_id": "0",
     "source": "successful_collection"
+   },
+   "fish_eye_stone": {
+    "item_id": "fish_eye_stone",
+    "absolute_day": 9,
+    "season_instance_id": "1",
+    "source": "successful_collection"
+   },
+   "amethyst": {
+    "item_id": "amethyst",
+    "absolute_day": 9,
+    "season_instance_id": "1",
+    "source": "successful_collection"
    }
   },
   "material_codex_unlocked_item_ids": [
+   "amethyst",
    "bridge_pine_resin",
    "calmheart_agate",
    "cloud_jade",
    "duck_stone",
+   "fish_eye_stone",
    "immortal_book_page",
    "jade_horn",
    "jade_immortal_scale",
@@ -448,25 +515,53 @@
     "day": 4,
     "source": "night_trial",
     "category": "formal_good"
+   },
+   "pair_001": {
+    "day": 8,
+    "source": "customer_meal",
+    "category": "formal_good"
    }
-  }
+  },
+  "heard_dishes": {
+   "no_autumn_bubble_skewer": {
+    "clue": "好像要用不系洲秋天泉边那种小鱼吐的泡泡",
+    "day": 8,
+    "speaker": "retired_veteran"
+   },
+   "researched_dish_024": {
+    "clue": "好像要用云雾山石缝里垂下来的长豆荚",
+    "day": 12,
+    "speaker": "mountain_road_workers"
+   }
+  },
+  "special_dishes_cooked": [
+   "mushroom_cloud_soup",
+   "way_home"
+  ]
  },
  "guests": {
   "mountain_road_workers": {
    "met": true,
-   "physical_arrival_count": 1,
-   "story_scene_progress_count": 1,
-   "last_appearance_open_day_index": 3,
+   "physical_arrival_count": 4,
+   "story_scene_progress_count": 4,
+   "last_appearance_open_day_index": 8,
    "arc_stage": null,
    "scene_bags": {},
    "used_rumor_topic_ids": [],
    "pending_one_time_scenes": [],
    "last_interaction_summary": null,
    "ever_paid_cash": true,
-   "extra": {},
-   "story_stage": 1,
-   "last_fixed_stage_day": 5,
-   "last_fixed_stage_open_day": 2
+   "extra": {
+    "signature_seen": "winter_bamboo_shoots_with_cured_pork",
+    "signature_meals": 3,
+    "played_scenes": [
+     "mountain_road_workers_repeat_1"
+    ],
+    "signature_third_line_said": true
+   },
+   "story_stage": 3,
+   "last_fixed_stage_day": 11,
+   "last_fixed_stage_open_day": 6
   },
   "stone_person": {
    "met": false,
@@ -483,35 +578,47 @@
   },
   "peddler": {
    "met": true,
-   "physical_arrival_count": 3,
-   "story_scene_progress_count": 2,
-   "last_appearance_open_day_index": 3,
+   "physical_arrival_count": 5,
+   "story_scene_progress_count": 4,
+   "last_appearance_open_day_index": 6,
    "arc_stage": null,
    "scene_bags": {},
-   "used_rumor_topic_ids": [],
+   "used_rumor_topic_ids": [
+    "taoist_quiets_haunting"
+   ],
    "pending_one_time_scenes": [],
    "last_interaction_summary": null,
    "ever_paid_cash": true,
-   "extra": {}
+   "extra": {
+    "played_scenes": [
+     "rainy_boat_missed_twice"
+    ]
+   },
+   "rumor_year": 1
   },
   "old_farmer": {
    "met": true,
-   "physical_arrival_count": 3,
-   "story_scene_progress_count": 1,
-   "last_appearance_open_day_index": 3,
+   "physical_arrival_count": 5,
+   "story_scene_progress_count": 2,
+   "last_appearance_open_day_index": 8,
    "arc_stage": null,
    "scene_bags": {},
    "used_rumor_topic_ids": [],
    "pending_one_time_scenes": [],
    "last_interaction_summary": null,
    "ever_paid_cash": true,
-   "extra": {}
+   "extra": {
+    "busy_streak": 0,
+    "played_scenes": [
+     "today_mud_is_red"
+    ]
+   }
   },
   "retired_veteran": {
    "met": true,
-   "physical_arrival_count": 3,
-   "story_scene_progress_count": 3,
-   "last_appearance_open_day_index": 3,
+   "physical_arrival_count": 4,
+   "story_scene_progress_count": 4,
+   "last_appearance_open_day_index": 5,
    "arc_stage": null,
    "scene_bags": {},
    "used_rumor_topic_ids": [],
@@ -522,16 +629,17 @@
     "signature_seen": "beggars_chicken",
     "signature_meals": 3,
     "played_scenes": [
-     "counts_exact_payment_before_food"
+     "counts_exact_payment_before_food",
+     "stays_ten_minutes_longer"
     ],
     "signature_third_line_said": true
    }
   },
   "hiking_couple": {
    "met": true,
-   "physical_arrival_count": 2,
-   "story_scene_progress_count": 1,
-   "last_appearance_open_day_index": 2,
+   "physical_arrival_count": 3,
+   "story_scene_progress_count": 2,
+   "last_appearance_open_day_index": 6,
    "arc_stage": null,
    "scene_bags": {},
    "used_rumor_topic_ids": [],
@@ -555,9 +663,9 @@
   },
   "mole_family": {
    "met": true,
-   "physical_arrival_count": 2,
-   "story_scene_progress_count": 1,
-   "last_appearance_open_day_index": 3,
+   "physical_arrival_count": 3,
+   "story_scene_progress_count": 2,
+   "last_appearance_open_day_index": 8,
    "arc_stage": null,
    "scene_bags": {},
    "used_rumor_topic_ids": [],
@@ -583,16 +691,16 @@
    "extra": {}
   },
   "wrong_door_mountain_spirit": {
-   "met": false,
-   "physical_arrival_count": 0,
-   "story_scene_progress_count": 0,
-   "last_appearance_open_day_index": null,
+   "met": true,
+   "physical_arrival_count": 1,
+   "story_scene_progress_count": 1,
+   "last_appearance_open_day_index": 6,
    "arc_stage": null,
    "scene_bags": {},
    "used_rumor_topic_ids": [],
    "pending_one_time_scenes": [],
    "last_interaction_summary": null,
-   "ever_paid_cash": false,
+   "ever_paid_cash": true,
    "extra": {}
   },
   "abandoned_doll": {
@@ -648,16 +756,16 @@
    "extra": {}
   },
   "chess_old_men": {
-   "met": false,
-   "physical_arrival_count": 0,
-   "story_scene_progress_count": 0,
-   "last_appearance_open_day_index": null,
+   "met": true,
+   "physical_arrival_count": 1,
+   "story_scene_progress_count": 1,
+   "last_appearance_open_day_index": 7,
    "arc_stage": null,
    "scene_bags": {},
    "used_rumor_topic_ids": [],
    "pending_one_time_scenes": [],
    "last_interaction_summary": null,
-   "ever_paid_cash": false,
+   "ever_paid_cash": true,
    "extra": {}
   },
   "song_dynasty_traveler": {
@@ -674,10 +782,10 @@
    "extra": {}
   },
   "taoist": {
-   "met": false,
-   "physical_arrival_count": 0,
-   "story_scene_progress_count": 0,
-   "last_appearance_open_day_index": null,
+   "met": true,
+   "physical_arrival_count": 1,
+   "story_scene_progress_count": 1,
+   "last_appearance_open_day_index": 4,
    "arc_stage": null,
    "scene_bags": {},
    "used_rumor_topic_ids": [],
@@ -688,9 +796,9 @@
   },
   "plein_air_students": {
    "met": true,
-   "physical_arrival_count": 1,
+   "physical_arrival_count": 2,
    "story_scene_progress_count": 1,
-   "last_appearance_open_day_index": 3,
+   "last_appearance_open_day_index": 7,
    "arc_stage": null,
    "scene_bags": {},
    "used_rumor_topic_ids": [],
@@ -1129,17 +1237,27 @@
    "extra": {}
   },
   "hiking_four_friends": {
-   "met": false,
-   "physical_arrival_count": 0,
-   "story_scene_progress_count": 0,
-   "last_appearance_open_day_index": null,
+   "met": true,
+   "physical_arrival_count": 3,
+   "story_scene_progress_count": 3,
+   "last_appearance_open_day_index": 7,
    "arc_stage": null,
    "scene_bags": {},
    "used_rumor_topic_ids": [],
    "pending_one_time_scenes": [],
    "last_interaction_summary": null,
-   "ever_paid_cash": false,
-   "extra": {}
+   "ever_paid_cash": true,
+   "extra": {
+    "signature_seen": "lamb_stew_with_white_radish",
+    "signature_meals": 3,
+    "played_scenes": [
+     "hiking_four_friends_repeat_3"
+    ],
+    "signature_third_line_said": true
+   },
+   "story_stage": 2,
+   "last_fixed_stage_day": 8,
+   "last_fixed_stage_open_day": 4
   },
   "book_watchman": {
    "met": false,
@@ -1210,7 +1328,7 @@
   "fox_guest": {
    "met": true,
    "recipe_granted": true,
-   "hosted_interaction_count": 0,
+   "hosted_interaction_count": 1,
    "story_complete": false,
    "codex_complete": false,
    "pending_first_arrival": false,
@@ -1220,9 +1338,9 @@
    "ingredient_guarantee": {}
   },
   "ji_chun": {
-   "met": false,
+   "met": true,
    "recipe_granted": false,
-   "hosted_interaction_count": 0,
+   "hosted_interaction_count": 2,
    "story_complete": false,
    "codex_complete": false,
    "pending_first_arrival": false,
@@ -1294,36 +1412,45 @@
  },
  "door_lamp": {
   "mode": "on",
-  "lit_open_night_count": 3,
+  "lit_open_night_count": 8,
   "first_prompt_answered": true,
-  "asked_season": "autumn",
-  "oil_nights": 6,
-  "oil_paid_total": 10,
-  "lit_seasons_completed": 0,
-  "echo_last_morning": 4,
+  "asked_season": "winter",
+  "oil_nights": 12,
+  "oil_paid_total": 20,
+  "lit_seasons_completed": 1,
+  "echo_last_morning": 10,
   "echo_pending_first": false,
-  "guest_echo_season": "autumn",
-  "asked_season_instance": 0,
-  "asked_season_day": 1,
-  "lit_night_streak": 6,
-  "lifetime_last_night": 6,
-  "lifetime_lit_nights": 6,
-  "lifetime_milestones_done": [],
-  "guest_echo_season_instance": 0,
+  "guest_echo_season": "winter",
+  "asked_season_instance": 1,
+  "asked_season_day": 7,
+  "lit_night_streak": 12,
+  "lifetime_last_night": 12,
+  "lifetime_lit_nights": 12,
+  "lifetime_milestones_done": [
+   "someone_recognizes_this_lamp"
+  ],
+  "guest_echo_season_instance": 1,
   "guest_echo_played_copy_ids": [
-   "lamp_guest_echo_veteran"
+   "lamp_guest_echo_veteran",
+   "lamp_guest_echo_taoist"
   ]
  },
  "restaurant": {
-  "open_days_since_last_exploration": 0,
-  "consecutive_open_calendar_days": 0,
-  "selected_menu_dish_ids": [],
-  "selected_special_dish_id": null,
+  "open_days_since_last_exploration": 3,
+  "consecutive_open_calendar_days": 3,
+  "selected_menu_dish_ids": [
+   "chestnut_braised_chicken",
+   "four_joy_meatballs",
+   "lamb_stew_with_white_radish",
+   "winter_bamboo_shoots_with_cured_pork",
+   "red_bean_peanut_congee"
+  ],
+  "selected_special_dish_id": "way_home",
   "today_first_arrival_used": false,
-  "today_special_guest_advanced": false,
+  "today_special_guest_advanced": true,
   "today_pair_encounter_used": false,
   "today_shape_quota_used": {
-   "quiet": 0,
+   "quiet": 1,
    "drop": 0
   },
   "pair_states": {
@@ -1331,14 +1458,29 @@
     "next_scene_index": 1,
     "consecutive_misses": 1,
     "played": false
+   },
+   "hiking_couple|peddler": {
+    "next_scene_index": 0,
+    "consecutive_misses": 1,
+    "played": false
+   },
+   "taoist|wrong_door_mountain_spirit": {
+    "next_scene_index": 0,
+    "consecutive_misses": 2,
+    "played": false
+   },
+   "chess_old_men|retired_veteran": {
+    "next_scene_index": 0,
+    "consecutive_misses": 1,
+    "played": false
    }
   },
   "queued_scenes": [],
   "accounting_opener_last": {
-   "season": "1-autumn",
-   "open_day": 1
+   "season": "1-winter",
+   "open_day": 7
   },
-  "last_profit_band": "small_profit",
+  "last_profit_band": "loss",
   "_pending_options": [
    "open_restaurant",
    "explore:buxizhou"
@@ -1356,43 +1498,21 @@
  },
  "collection": {
   "in_progress": false,
-  "trip_index": 3,
+  "trip_index": 4,
   "map_visit_count": {
-   "buxizhou": 3
+   "buxizhou": 4
   },
   "map_player_names": {},
   "pre_rolled": {
    "encounters": [
     {
      "kind": "item",
-     "item_id": "jade_horn",
+     "item_id": "bridge_pine_resin",
      "protected": false
     },
     {
      "kind": "item",
-     "item_id": "jade_immortal_scale",
-     "quantity": 2,
-     "protected": true
-    },
-    {
-     "kind": "item",
-     "item_id": "quicksand_chalcedony",
-     "protected": false
-    },
-    {
-     "kind": "item",
-     "item_id": "rain_mushroom",
-     "protected": false,
-     "quantity": 3
-    },
-    {
-     "kind": "item",
-     "item_id": "cloud_jade",
-     "protected": false
-    },
-    {
-     "kind": "item",
-     "item_id": "night_spike_fruit",
+     "item_id": "water_script_stone",
      "protected": false
     },
     {
@@ -1401,7 +1521,28 @@
     },
     {
      "kind": "item",
-     "item_id": "calmheart_agate",
+     "item_id": "rain_mushroom",
+     "protected": false,
+     "quantity": 1
+    },
+    {
+     "kind": "item",
+     "item_id": "fish_eye_stone",
+     "protected": false
+    },
+    {
+     "kind": "item",
+     "item_id": "amethyst",
+     "protected": false
+    },
+    {
+     "kind": "item",
+     "item_id": "quicksand_chalcedony",
+     "protected": false
+    },
+    {
+     "kind": "item",
+     "item_id": "ink_amber",
      "protected": false
     }
    ],
@@ -1409,35 +1550,35 @@
    "rabbit_information_case_id": null,
    "adventure_opening_line_id": null
   },
-  "resolved_encounters": 8,
+  "resolved_encounters": 7,
   "basket": [
    {
-    "item_id": "jade_horn",
+    "item_id": "bridge_pine_resin",
     "quantity": 1,
     "slots": 1
    },
    {
-    "item_id": "jade_immortal_scale",
-    "quantity": 2,
+    "item_id": "water_script_stone",
+    "quantity": 1,
+    "slots": 1
+   },
+   {
+    "item_id": "rain_mushroom",
+    "quantity": 1,
+    "slots": 1
+   },
+   {
+    "item_id": "fish_eye_stone",
+    "quantity": 1,
+    "slots": 1
+   },
+   {
+    "item_id": "amethyst",
+    "quantity": 1,
     "slots": 1
    },
    {
     "item_id": "quicksand_chalcedony",
-    "quantity": 1,
-    "slots": 1
-   },
-   {
-    "item_id": "cloud_jade",
-    "quantity": 1,
-    "slots": 1
-   },
-   {
-    "item_id": "night_spike_fruit",
-    "quantity": 1,
-    "slots": 1
-   },
-   {
-    "item_id": "calmheart_agate",
     "quantity": 1,
     "slots": 1
    }
@@ -1446,23 +1587,23 @@
   "broadcast": {
    "last_track": "basket",
    "consecutive_silent_slots": 0,
-   "consecutive_sounding_slots": 2,
+   "consecutive_sounding_slots": 1,
    "used_copy_ids_this_trip": [
-    "不知名的水鸟贴江飞过。翅膀尖点了一下水面，涟漪扩散开来，它已经不见了。",
-    "东西在背后挤出一点轮廓。肩带比刚才诚实了。",
-    "最后一格空着。忽然比前五格都显眼。"
+    "日头偏了偏。",
+    "篓子晃荡的声音闷了些。"
    ],
    "rare_override_used_this_trip": false
   },
   "trip_result": {
-   "sellable_junk_total_value": 103,
+   "sellable_junk_total_value": 153,
    "count": 5,
    "unpriced_count": 0
   },
   "wondrous_trip_days": [
-   2
+   2,
+   9
   ],
-  "major_adventure_consecutive_eligible_misses": 1,
+  "major_adventure_consecutive_eligible_misses": 2,
   "completed_major_adventure_event_ids": [
    "buxizhou_rabbit_transformation",
    "buxizhou_river_dragon_shadow"
@@ -1479,8 +1620,8 @@
    "min_cash": 122,
    "settled": true
   },
-  "_departure_copy_id": "fill_bottle_at_mountain_spring",
-  "_misses_before_roll": 0,
+  "_departure_copy_id": "incense_at_earth_god_shrine",
+  "_misses_before_roll": 1,
   "scene": "underwater",
   "island_seen_this_trip": false,
   "island_pending": false,
@@ -1490,7 +1631,7 @@
   "rain_blessing_applied": false,
   "successful_collections_this_trip": 6,
   "last_successful_collection_this_trip": {
-   "item_id": "calmheart_agate",
+   "item_id": "quicksand_chalcedony",
    "quantity": 1,
    "basket_index": 5
   },
@@ -1517,11 +1658,10 @@
   },
   "closing_ordinary": {
    "used": [
-    "bowls_dry_on_bamboo_rack",
-    "last_mountain_light_sinks",
+    "stove_out_counter_warm",
     "last_chair_on_table"
    ],
-   "cycle": 1,
+   "cycle": 2,
    "last": "last_chair_on_table"
   },
   "lamp_leave_on_autumn": {
@@ -1533,10 +1673,12 @@
   },
   "xiao_song_open_accounting": {
    "used": [
-    "2"
+    "2",
+    "1",
+    "0"
    ],
    "cycle": 1,
-   "last": "2"
+   "last": "0"
   },
   "morning_atmosphere_autumn_not_rainy": {
    "used": [
@@ -1548,51 +1690,57 @@
   },
   "_once_cards": {
    "used": [
-    "autumn_osmanthus_cake_crumbs"
+    "autumn_osmanthus_cake_crumbs",
+    "xiao_song_cultivation_complaint",
+    "xiao_song_mother_scarf"
    ]
   },
   "morning_action_regular": {
    "used": [
-    "warm_porridge_before_sleepiness",
-    "roasted_sweet_potato",
     "bright_stones_dream",
-    "a_deng_clean_counter"
+    "winter_clothes_and_white_breath",
+    "warm_porridge_before_sleepiness"
    ],
-   "cycle": 1,
-   "last": "a_deng_clean_counter"
+   "cycle": 2,
+   "last": "warm_porridge_before_sleepiness"
   },
   "lamp_echo_lit": {
    "used": [
     "lamp_echo_lit_still_warm",
-    "lamp_echo_lit_wick_flower"
+    "lamp_echo_lit_wick_flower",
+    "lamp_echo_lit_went_out_by_itself",
+    "lamp_echo_lit_counting_wick_flowers"
    ],
    "cycle": 1,
-   "last": "lamp_echo_lit_wick_flower"
+   "last": "lamp_echo_lit_counting_wick_flowers"
   },
   "ledger_without_junk": {
    "used": [
-    "0"
+    "0",
+    "1"
    ],
-   "cycle": 1,
-   "last": "0"
+   "cycle": 2,
+   "last": "1"
   },
   "exploration_departure": {
    "used": [
     "mountain_still_asleep_to_ferry",
     "vine_slope_old_bamboo_leaves",
-    "fill_bottle_at_mountain_spring"
+    "fill_bottle_at_mountain_spring",
+    "incense_at_earth_god_shrine"
    ],
    "cycle": 1,
-   "last": "fill_bottle_at_mountain_spring"
+   "last": "incense_at_earth_god_shrine"
   },
   "dusk_announcement_buxizhou": {
    "used": [
     "0",
     "3",
-    "2"
+    "2",
+    "1"
    ],
    "cycle": 1,
-   "last": "2"
+   "last": "1"
   },
   "exploration_homeward": {
    "used": [
@@ -1605,21 +1753,17 @@
   },
   "xiao_song_appraisal": {
    "used": [
-    "2",
-    "0",
-    "1"
+    "2"
    ],
-   "cycle": 1,
-   "last": "1"
+   "cycle": 2,
+   "last": "2"
   },
   "lamp_non_open_night": {
    "used": [
-    "lamp_non_open_a_deng_refilled",
-    "lamp_non_open_someone_passed",
-    "lamp_non_open_seen_from_halfway"
+    "lamp_non_open_someone_passed"
    ],
-   "cycle": 1,
-   "last": "lamp_non_open_seen_from_halfway"
+   "cycle": 2,
+   "last": "lamp_non_open_someone_passed"
   },
   "collection_shelf_keep": {
    "used": [
@@ -1632,18 +1776,24 @@
   "opening_transition": {
    "used": [
     "dew_on_windowsill",
-    "morning_light_checks_pantry"
+    "morning_light_checks_pantry",
+    "winter_fine_snow",
+    "stove_fire_rises",
+    "tea_steam_and_menu_plaques",
+    "cutting_board_and_sharpened_knife",
+    "flip_open_sign"
    ],
    "cycle": 1,
-   "last": "morning_light_checks_pantry"
+   "last": "flip_open_sign"
   },
   "compact_old_farmer": {
    "used": [
     "farmer_compact_dry_mud",
-    "farmer_compact_predicts_rain"
+    "farmer_compact_predicts_rain",
+    "farmer_compact_early_meal"
    ],
    "cycle": 1,
-   "last": "farmer_compact_predicts_rain"
+   "last": "farmer_compact_early_meal"
   },
   "compact_hiking_couple": {
    "used": [
@@ -1662,25 +1812,27 @@
   },
   "collection_shelf_morning": {
    "used": [
-    "shelf_morning_push_in",
     "shelf_morning_a_deng_glance"
    ],
-   "cycle": 1,
+   "cycle": 2,
    "last": "shelf_morning_a_deng_glance"
   },
   "rainy_morning_hint": {
    "used": [
     "rainy_hint_xiaosong_window",
-    "rainy_hint_path_wet"
+    "rainy_hint_path_wet",
+    "rainy_hint_xiaosong_umbrella"
    ],
-   "cycle": 1,
-   "last": "rainy_hint_path_wet"
+   "cycle": 2,
+   "last": "rainy_hint_xiaosong_umbrella"
   },
   "_map_seasonal": {
-   "autumn_scale_leaves@0": true
+   "autumn_scale_leaves@0": true,
+   "winter_spring_under_ice@1": true
   },
   "_map_seasonal_done": {
-   "buxizhou/0": true
+   "buxizhou/0": true,
+   "buxizhou/1": true
   },
   "rain_mushroom_regrown": {
    "used": [
@@ -1692,17 +1844,19 @@
   },
   "veteran_phase": {
    "used": [
-    "counts_exact_payment_before_food"
+    "counts_exact_payment_before_food",
+    "stays_ten_minutes_longer"
    ],
    "cycle": 1,
-   "last": "counts_exact_payment_before_food"
+   "last": "stays_ten_minutes_longer"
   },
   "entrance_retired_veteran": {
    "used": [
-    "veteran_entrance_wall_table_taken"
+    "veteran_entrance_wall_table_taken",
+    "veteran_entrance_checks_the_door"
    ],
    "cycle": 1,
-   "last": "veteran_entrance_wall_table_taken"
+   "last": "veteran_entrance_checks_the_door"
   },
   "compact_mole_family": {
    "used": [
@@ -1733,16 +1887,121 @@
   "empty_encounter": {
    "used": [],
    "cycle": 1,
-   "last": "1"
+   "last": "3"
+  },
+  "morning_atmosphere_winter_rainy": {
+   "used": [
+    "winter_sleet_handful_of_salt"
+   ],
+   "cycle": 2,
+   "last": "winter_sleet_handful_of_salt"
+  },
+  "ledger_with_junk": {
+   "used": [
+    "2"
+   ],
+   "cycle": 1,
+   "last": "2"
+  },
+  "scene_peddler": {
+   "used": [
+    "rainy_boat_missed_twice"
+   ],
+   "cycle": 1,
+   "last": "rainy_boat_missed_twice"
+  },
+  "lamp_ask_winter": {
+   "used": [
+    "lamp_ask_winter_mountain_road_is_slippery"
+   ],
+   "cycle": 1,
+   "last": "lamp_ask_winter_mountain_road_is_slippery"
+  },
+  "lamp_leave_on_winter": {
+   "used": [
+    "lamp_on_winter_until_someone_passes"
+   ],
+   "cycle": 1,
+   "last": "lamp_on_winter_until_someone_passes"
+  },
+  "morning_atmosphere_winter_not_rainy": {
+   "used": [
+    "winter_xiaosong_candied_chestnuts",
+    "winter_smoked_meat_and_snow_blossom"
+   ],
+   "cycle": 1,
+   "last": "winter_smoked_meat_and_snow_blossom"
+  },
+  "rain_mushroom_multiplied": {
+   "used": [
+    "3"
+   ],
+   "cycle": 1,
+   "last": "3"
+  },
+  "rumor_peddler": {
+   "used": [
+    "taoist_quiets_haunting"
+   ],
+   "cycle": 1,
+   "last": "taoist_quiets_haunting"
+  },
+  "rumor_tmpl_peddler": {
+   "used": [],
+   "cycle": 1,
+   "last": "dismisses_own_rumor"
+  },
+  "entrance_peddler": {
+   "used": [
+    "peddler_entrance_late_today"
+   ],
+   "cycle": 1,
+   "last": "peddler_entrance_late_today"
+  },
+  "scene_hiking_four_friends": {
+   "used": [
+    "hiking_four_friends_repeat_3"
+   ],
+   "cycle": 1,
+   "last": "hiking_four_friends_repeat_3"
+  },
+  "compact_plein_air_students": {
+   "used": [
+    "students_compact_share_three_dishes"
+   ],
+   "cycle": 1,
+   "last": "students_compact_share_three_dishes"
+  },
+  "scene_mountain_road_workers": {
+   "used": [
+    "mountain_road_workers_repeat_1"
+   ],
+   "cycle": 1,
+   "last": "mountain_road_workers_repeat_1"
+  },
+  "scene_old_farmer": {
+   "used": [
+    "today_mud_is_red"
+   ],
+   "cycle": 1,
+   "last": "today_mud_is_red"
+  },
+  "entrance_old_farmer": {
+   "used": [
+    "old_farmer_entrance_door_at_daybreak"
+   ],
+   "cycle": 1,
+   "last": "old_farmer_entrance_door_at_daybreak"
   }
  },
  "flags": {
   "cash_band_b_rule_explained": false,
   "last_day_notice_seen": false,
-  "xiao_song_junk_shop_joke_seen": false,
+  "xiao_song_junk_shop_joke_seen": true,
   "xiao_song_item_reaction_seen": {
    "immortal_book_page": true,
-   "jade_immortal_scale": true
+   "jade_immortal_scale": true,
+   "rain_mushroom": true
   },
   "winter_strange_feather_discovered": false,
   "winter_strange_feather_discovery_day": null,
@@ -1758,7 +2017,11 @@
   "ingredient_sale_hint_shown_this_cash_dip": false,
   "shelf_tight_cash_said_this_dip": false,
   "special_recipe_grant_hint_seen": true,
-  "road_workers_chair_repaired": true
+  "road_workers_chair_repaired": true,
+  "road_workers_east_eave_repaired": true,
+  "giant_forest_unlocked": true,
+  "cave_gear_purchased": true,
+  "peddler_first_gear_offer_done": true
  },
  "world_events": {
   "jade_immortal_migration": {
@@ -1791,24 +2054,57 @@
   "years_used": []
  },
  "totals": {
-  "open_day_count": 3,
-  "explore_day_count": 3,
+  "open_day_count": 8,
+  "explore_day_count": 4,
   "rest_day_count": 0,
-  "max_open_streak": 1,
-  "guest_party_count": 17,
-  "special_guest_visit_count": 2,
-  "no_order_party_count": 2,
-  "dishes_served": 24,
-  "full_scenes_rendered": 12,
-  "gift_payment_count": 2,
-  "keepsake_instances_received": 3,
+  "max_open_streak": 3,
+  "guest_party_count": 34,
+  "special_guest_visit_count": 6,
+  "no_order_party_count": 3,
+  "dishes_served": 66,
+  "full_scenes_rendered": 31,
+  "gift_payment_count": 4,
+  "keepsake_instances_received": 4,
   "item_departures": 0,
   "pass_count": 1,
   "forgone_junk_value": 0,
-  "signature_dish_orders": 5
+  "signature_dish_orders": 11
  },
  "yearbook": {
-  "closed_years": {},
+  "closed_years": {
+   "1": {
+    "year": 1,
+    "start_day": 1,
+    "end_day": 12,
+    "days": 12,
+    "partial": false,
+    "coverage_start_day": 1,
+    "totals": {
+     "open_day_count": 8,
+     "explore_day_count": 4,
+     "rest_day_count": 0,
+     "max_open_streak": 3,
+     "guest_party_count": 34,
+     "special_guest_visit_count": 6,
+     "no_order_party_count": 3,
+     "dishes_served": 66,
+     "full_scenes_rendered": 31,
+     "gift_payment_count": 4,
+     "keepsake_instances_received": 4,
+     "item_departures": 0,
+     "pass_count": 1,
+     "forgone_junk_value": 0,
+     "signature_dish_orders": 11
+    },
+    "guests_met": 15,
+    "recipes_unlocked": 6,
+    "items_seen": 14,
+    "items_collected": 14,
+    "pending_junk_count": 0,
+    "pending_junk_value": 0,
+    "final_cash": 342
+   }
+  },
   "current": {
    "year": 1,
    "start_day": 1,
@@ -1820,7 +2116,7 @@
     "recipe_ids": [],
     "items": {}
    },
-   "max_open_streak": 1
+   "max_open_streak": 3
   }
  },
  "seasonbook": {
@@ -2085,30 +2381,298 @@
      "guests": 10,
      "keepsakes": 2
     }
+   },
+   "1": {
+    "season_instance_id": "1",
+    "season": "winter",
+    "year": 1,
+    "content_mode": "full_game",
+    "start_day": 7,
+    "end_day": 12,
+    "coverage_start_day": 7,
+    "partial": false,
+    "baseline_complete": true,
+    "restaurant_name": "问津渡口",
+    "is_banquet_night": false,
+    "unlocked": {
+     "materials": [
+      {
+       "id": "amethyst",
+       "name": "紫水晶"
+      },
+      {
+       "id": "bridge_pine_resin",
+       "name": "石桥松香"
+      },
+      {
+       "id": "calmheart_agate",
+       "name": "澄心玛瑙"
+      },
+      {
+       "id": "cloud_jade",
+       "name": "如云如玉"
+      },
+      {
+       "id": "duck_stone",
+       "name": "鸭子石"
+      },
+      {
+       "id": "fish_eye_stone",
+       "name": "鱼眼石"
+      },
+      {
+       "id": "immortal_book_page",
+       "name": "仙人书"
+      },
+      {
+       "id": "jade_horn",
+       "name": "玉犄"
+      },
+      {
+       "id": "jade_immortal_scale",
+       "name": "碧中仙鳞片"
+      },
+      {
+       "id": "night_spike_fruit",
+       "name": "刺夜球"
+      },
+      {
+       "id": "quicksand_chalcedony",
+       "name": "流沙玉髓"
+      },
+      {
+       "id": "rain_mushroom",
+       "name": "雨菇"
+      },
+      {
+       "id": "river_map_bone",
+       "name": "江纹骨"
+      },
+      {
+       "id": "water_script_stone",
+       "name": "水文石"
+      }
+     ],
+     "recipes": [
+      {
+       "id": "ordinary:lotus_root_pork_rib_soup",
+       "name": "莲藕排骨汤"
+      },
+      {
+       "id": "ordinary:nanjing_salted_duck",
+       "name": "盐水鸭"
+      },
+      {
+       "id": "ordinary:osmanthus_yam_sticks",
+       "name": "桂花山药条"
+      },
+      {
+       "id": "special:honey_glazed_ham",
+       "name": "仙人酿蜜汁火方"
+      },
+      {
+       "id": "special:mushroom_cloud_soup",
+       "name": "菇云碧布汤"
+      },
+      {
+       "id": "special:way_home",
+       "name": "归路"
+      }
+     ],
+     "guests": [
+      {
+       "id": "guests:chess_old_men",
+       "name": "两个下棋的老头"
+      },
+      {
+       "id": "guests:earth_god",
+       "name": "土地爷"
+      },
+      {
+       "id": "guests:hiking_couple",
+       "name": "爬山的情侣"
+      },
+      {
+       "id": "guests:hiking_four_friends",
+       "name": "一起爬山的四个女生"
+      },
+      {
+       "id": "guests:mole_family",
+       "name": "鼹鼠一家子"
+      },
+      {
+       "id": "guests:mountain_road_workers",
+       "name": "三位修山路的工人"
+      },
+      {
+       "id": "guests:old_farmer",
+       "name": "老农夫"
+      },
+      {
+       "id": "guests:peddler",
+       "name": "货郎"
+      },
+      {
+       "id": "guests:plein_air_students",
+       "name": "写生的学生"
+      },
+      {
+       "id": "guests:retired_veteran",
+       "name": "退伍的老兵"
+      },
+      {
+       "id": "guests:taoist",
+       "name": "道士"
+      },
+      {
+       "id": "guests:wrong_door_mountain_spirit",
+       "name": "走错门的山鬼"
+      },
+      {
+       "id": "special_guests:fox_guest",
+       "name": "戴斗笠的狐狸"
+      },
+      {
+       "id": "special_guests:ji_chun",
+       "name": "寄春"
+      },
+      {
+       "id": "special_guests:lonely_mineralogist",
+       "name": "孤独的矿物学家"
+      }
+     ],
+     "keepsakes": [
+      {
+       "id": "mole_pinecone",
+       "name": "松果"
+      },
+      {
+       "id": "students_forgotten_drawing_board",
+       "name": "忘在墙边的画板"
+      }
+     ]
+    },
+    "new": {
+     "materials": [
+      {
+       "id": "amethyst",
+       "name": "紫水晶"
+      },
+      {
+       "id": "fish_eye_stone",
+       "name": "鱼眼石"
+      }
+     ],
+     "recipes": [
+      {
+       "id": "ordinary:lotus_root_pork_rib_soup",
+       "name": "莲藕排骨汤"
+      },
+      {
+       "id": "ordinary:nanjing_salted_duck",
+       "name": "盐水鸭"
+      },
+      {
+       "id": "ordinary:osmanthus_yam_sticks",
+       "name": "桂花山药条"
+      }
+     ],
+     "guests": [
+      {
+       "id": "guests:chess_old_men",
+       "name": "两个下棋的老头"
+      },
+      {
+       "id": "guests:hiking_four_friends",
+       "name": "一起爬山的四个女生"
+      },
+      {
+       "id": "guests:taoist",
+       "name": "道士"
+      },
+      {
+       "id": "guests:wrong_door_mountain_spirit",
+       "name": "走错门的山鬼"
+      },
+      {
+       "id": "special_guests:ji_chun",
+       "name": "寄春"
+      }
+     ],
+     "keepsakes": []
+    },
+    "counts": {
+     "materials": 14,
+     "recipes": 6,
+     "guests": 15,
+     "keepsakes": 2
+    },
+    "new_counts": {
+     "materials": 2,
+     "recipes": 3,
+     "guests": 5,
+     "keepsakes": 0
+    }
    }
   },
   "current": {
-   "season_instance_id": "0",
-   "season": "autumn",
+   "season_instance_id": "1",
+   "season": "winter",
    "year": 1,
    "content_mode": "full_game",
-   "start_day": 1,
-   "coverage_start_day": 1,
+   "start_day": 7,
+   "coverage_start_day": 7,
    "baseline_complete": true,
    "baseline": {
-    "materials": [],
-    "recipes": [],
-    "guests": [],
-    "keepsakes": []
+    "materials": [
+     "bridge_pine_resin",
+     "calmheart_agate",
+     "cloud_jade",
+     "duck_stone",
+     "immortal_book_page",
+     "jade_horn",
+     "jade_immortal_scale",
+     "night_spike_fruit",
+     "quicksand_chalcedony",
+     "rain_mushroom",
+     "river_map_bone",
+     "water_script_stone"
+    ],
+    "recipes": [
+     "special:honey_glazed_ham",
+     "special:mushroom_cloud_soup",
+     "special:way_home"
+    ],
+    "guests": [
+     "guests:earth_god",
+     "guests:hiking_couple",
+     "guests:mole_family",
+     "guests:mountain_road_workers",
+     "guests:old_farmer",
+     "guests:peddler",
+     "guests:plein_air_students",
+     "guests:retired_veteran",
+     "special_guests:fox_guest",
+     "special_guests:lonely_mineralogist"
+    ],
+    "keepsakes": [
+     "mole_pinecone",
+     "students_forgotten_drawing_board"
+    ]
    }
   }
  },
  "shop": {
-  "repaired_project_ids": [],
-  "repaired_day": {},
+  "repaired_project_ids": [
+   "east_eaves"
+  ],
+  "repaired_day": {
+   "east_eaves": 8
+  },
   "repair_used_seasons": [],
   "session_done_seasons": [
-   "0"
+   "0",
+   "1"
   ],
   "open": null,
   "first_intro_seen": true,
@@ -2130,49 +2694,72 @@
     "dishes": [],
     "materials": [],
     "guests_met": 0
+   },
+   "1": {
+    "dishes": [
+     "pair_003",
+     "pair_051"
+    ],
+    "materials": [
+     "bridge_pine_resin",
+     "calmheart_agate",
+     "cloud_jade",
+     "duck_stone",
+     "immortal_book_page",
+     "jade_horn",
+     "jade_immortal_scale",
+     "night_spike_fruit",
+     "quicksand_chalcedony",
+     "rain_mushroom",
+     "river_map_bone",
+     "water_script_stone"
+    ],
+    "guests_met": 10
    }
   },
   "reported": [
-   "0"
+   "0",
+   "1"
   ],
   "reports": {
-   "0": "【秋末·图鉴小结】\n以下为完整图鉴的累计图鉴进度。\n不系洲物资：已解锁12/21种，未解锁9种。（本季新增12）\n特殊菜品：已解锁2/86道，未解锁84道。（本季新增2）\n正式好菜：已解锁1/38道，未解锁37道。\n平平无奇：已解锁0/25道，未解锁25道。\n厨房灾难：已解锁1/23道，未解锁22道。\n客人图鉴：已解锁10/61位／组，未解锁51位／组。（本季新增10）"
+   "0": "【秋末·图鉴小结】\n以下为完整图鉴的累计图鉴进度。\n不系洲物资：已解锁12/21种，未解锁9种。（本季新增12）\n特殊菜品：已解锁2/86道，未解锁84道。（本季新增2）\n正式好菜：已解锁1/38道，未解锁37道。\n平平无奇：已解锁0/25道，未解锁25道。\n厨房灾难：已解锁1/23道，未解锁22道。\n客人图鉴：已解锁10/61位／组，未解锁51位／组。（本季新增10）",
+   "1": "【冬末·图鉴小结】\n以下为完整图鉴的累计图鉴进度。\n不系洲物资：已解锁14/21种，未解锁7种。（本季新增2）\n特殊菜品：已解锁3/86道，未解锁83道。（本季新增1）\n正式好菜：已解锁2/38道，未解锁36道。\n平平无奇：已解锁0/25道，未解锁25道。\n厨房灾难：已解锁1/23道，未解锁22道。\n客人图鉴：已解锁15/61位／组，未解锁46位／组。（本季新增5）"
   }
  },
  "menu_variety": {
   "snapshots": [
    {
-    "i": 1,
+    "i": 6,
     "dishes": [
-     "beggars_chicken",
-     "steamed_sea_bass",
-     "sichuan_boiled_pork_slices",
-     "red_bean_peanut_congee",
-     "scallion_oil_taro"
+     "chestnut_braised_chicken",
+     "four_joy_meatballs",
+     "lamb_stew_with_white_radish",
+     "winter_bamboo_shoots_with_cured_pork",
+     "red_bean_peanut_congee"
     ],
     "new": false,
     "special": false
    },
    {
-    "i": 2,
+    "i": 7,
     "dishes": [
-     "beggars_chicken",
-     "steamed_sea_bass",
-     "sichuan_boiled_pork_slices",
-     "red_bean_peanut_congee",
-     "scallion_oil_taro"
+     "chestnut_braised_chicken",
+     "four_joy_meatballs",
+     "lamb_stew_with_white_radish",
+     "winter_bamboo_shoots_with_cured_pork",
+     "red_bean_peanut_congee"
     ],
     "new": false,
     "special": false
    },
    {
-    "i": 3,
+    "i": 8,
     "dishes": [
-     "beggars_chicken",
-     "steamed_sea_bass",
-     "sichuan_boiled_pork_slices",
-     "red_bean_peanut_congee",
-     "scallion_oil_taro"
+     "chestnut_braised_chicken",
+     "four_joy_meatballs",
+     "lamb_stew_with_white_radish",
+     "winter_bamboo_shoots_with_cured_pork",
+     "red_bean_peanut_congee"
     ],
     "new": false,
     "special": false
@@ -2183,60 +2770,76 @@
    "steamed_sea_bass",
    "sichuan_boiled_pork_slices",
    "red_bean_peanut_congee",
-   "scallion_oil_taro"
+   "scallion_oil_taro",
+   "chestnut_braised_chicken",
+   "four_joy_meatballs",
+   "lamb_stew_with_white_radish",
+   "winter_bamboo_shoots_with_cured_pork"
   ],
-  "last_new_open_day": null,
+  "last_new_open_day": 4,
   "last_line_open_day": null,
   "last_by_guest": {},
   "today_open_day": null
  },
  "menu_listing_counts": {
   "_days": [
-   1,
-   3,
-   5
+   7,
+   8,
+   10,
+   11,
+   12
   ],
   "beggars_chicken": 3,
   "steamed_sea_bass": 3,
   "sichuan_boiled_pork_slices": 3,
-  "red_bean_peanut_congee": 3,
-  "scallion_oil_taro": 3
+  "red_bean_peanut_congee": 8,
+  "scallion_oil_taro": 3,
+  "chestnut_braised_chicken": 5,
+  "four_joy_meatballs": 5,
+  "lamb_stew_with_white_radish": 5,
+  "winter_bamboo_shoots_with_cured_pork": 5
  },
  "acquaintance": {
   "trail_ids": [
    "plein_air_students",
-   "wrong_door_mountain_spirit"
+   "wrong_door_mountain_spirit",
+   "chess_old_men"
   ],
-  "pending_intro_ids": [
-   "wrong_door_mountain_spirit"
-  ],
+  "pending_intro_ids": [],
   "trip_tx": {
    "2": null,
    "4": "plein_air_students",
-   "6": "wrong_door_mountain_spirit"
+   "6": "wrong_door_mountain_spirit",
+   "9": "chess_old_men"
   },
   "bootstrap_done": true
  },
  "peddler_shop": {
-  "last_visit_season_instance": 0,
+  "last_visit_season_instance": 1,
   "pending": null,
-  "purchases": []
+  "purchases": [
+   {
+    "item_id": "cave_gear",
+    "day": 12,
+    "price": 60
+   }
+  ]
  },
  "peddler_loan": {
-  "ask_count": 0,
+  "ask_count": 1,
   "year_plans": {
    "1": {
     "active": true,
     "start_day": 7,
-    "asked": false
+    "asked": true
    }
   },
   "next_repeat_copy_index": 0,
-  "lent": false,
-  "outstanding": false,
+  "lent": true,
+  "outstanding": true,
   "repaid": false,
-  "loan_day": null,
-  "loan_season_index": null,
+  "loan_day": 7,
+  "loan_season_index": 1,
   "referred_wedding_held": false,
   "referred_failed": false
  },
@@ -2277,7 +2880,7 @@
     "cooked": false
    }
   },
-  "trial_day": 6,
+  "trial_day": 12,
   "trials_used": 0,
   "prompted_pair_ids": [
    "pair_001",
@@ -2307,10 +2910,10 @@
  },
  "status_snapshot": {
   "lines": {
-   "库存": "仙人书×3、碧中仙鳞片×3、雨菇×3",
+   "库存": "仙人书×1、雨菇×3",
    "博古架：": "博古架：水文石、江纹骨、鸭子石（3/3）",
    "地图：": "不系洲",
-   "店面：": "店面：已修好0/8处"
+   "店面：": "店面：已修好1/8处"
   }
  },
  "appraisal": {
@@ -2337,7 +2940,7 @@
     "day": 4
    }
   ],
-  "morning_day": 6
+  "morning_day": 12
  },
  "walker": {
   "walker_visit_count": 0,
@@ -2356,9 +2959,9 @@
  },
  "route_guide": {
   "four_friends_forest": {
-   "stage": 1,
-   "wait": 2,
-   "last_counted_open_day": 3
+   "stage": null,
+   "wait": 0,
+   "last_counted_open_day": 5
   },
   "taoist_cloud_mountain": {
    "stage": null,
