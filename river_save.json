@@ -4,97 +4,82 @@
  "content_mode": "full_game",
  "rng": {
   "seed": 1291564285,
-  "state": 1948544946,
-  "calls": 1473
+  "state": 237285227,
+  "calls": 1526
  },
  "game_state": "playing",
  "world": {
   "restaurant_name": "问津渡口",
   "opening_prologue_completed": true,
   "first_day_forced_open_completed": true,
-  "absolute_day": 41,
+  "absolute_day": 42,
   "season": "spring",
-  "season_day": 5,
+  "season_day": 6,
   "year": 3,
   "current_weather_group": "rainy",
-  "current_weather_detail": "drizzle",
-  "current_morning_card_id": "spring_needle_rain_swallows",
-  "current_action": "open_restaurant",
-  "current_map": "buxizhou",
+  "current_weather_detail": "light_rain",
+  "current_morning_card_id": "spring_thin_rain_family_murmur",
+  "current_action": "explore",
+  "current_map": "sinkhole",
   "phase": "day_end",
   "pending_interaction": null,
-  "previous_weather_group": "not_rainy"
+  "previous_weather_group": "rainy"
  },
  "economy": {
-  "cash": 506,
-  "pending_sale": [],
+  "cash": 414,
+  "pending_sale": [
+   {
+    "kind": "item",
+    "id": "moon_milk_stone",
+    "quantity": 1
+   },
+   {
+    "kind": "item",
+    "id": "obsidian",
+    "quantity": 1
+   },
+   {
+    "kind": "item",
+    "id": "hollow_crystal",
+    "quantity": 1
+   },
+   {
+    "kind": "item",
+    "id": "firefly_jelly",
+    "quantity": 1
+   }
+  ],
   "today": {
-   "planned_party_count": 4,
-   "guest_party_count": 4,
-   "named_guest_party_count": 3,
+   "planned_party_count": null,
+   "guest_party_count": 0,
+   "named_guest_party_count": 0,
    "no_order_party_count": 0,
-   "generic_passerby_party_count": 1,
-   "ordinary_dish_order_count": 3,
-   "dishes_ordered": [
-    "no_autumn_bubble_skewer",
-    "tofu_crucian_carp_soup",
-    "tofu_crucian_carp_soup",
-    "sweet_fermented_rice_dumplings"
-   ],
-   "ordinary_dish_profit": 28,
-   "special_dish_profit": 14,
+   "generic_passerby_party_count": 0,
+   "ordinary_dish_order_count": 0,
+   "dishes_ordered": [],
+   "ordinary_dish_profit": 0,
+   "special_dish_profit": 0,
    "special_dish_free_count": 0,
-   "junk_sale_revenue": 93,
+   "junk_sale_revenue": 0,
    "lamp_oil_cost": 2,
    "lamp_oil_waived": false,
-   "net_cashflow": 63,
+   "net_cashflow": -92,
    "settlement_completed": true,
    "gift_offered": false,
    "last_scene_guest_left": false,
-   "service": {
-    "names": [
-     "holiday_octopus",
-     "mushroom_tour_group",
-     "tidy_dust_spirit"
-    ],
-    "paired": [],
-    "index": 3,
-    "cap": 3,
-    "target": 3,
-    "full": [
-     "一只章鱼带着湿润的披巾进来，点了不秋泡泡下酒。几只腕足同时挪椅子、倒水、收包，动作从容，桌面很快摆得整整齐齐。\n可饭一上来，它却开始找筷子。你指给它看，筷子已经被另一只腕足拿着，稳稳停在盘边。\n它低头看了一圈，有点不好意思，说今天休假，大家好像都还没商量好该做什么。",
-     "五只蘑菇挤着进门，菌盖有高有低。点了一份豆腐鲫鱼汤，它们顺着盘边站成一圈，轮流介绍自己是领队。\n你问到底听谁的，五个声音从左到右响起来，又从右到左争回去。\n小松只好先把勺子分好。吃到第一口，它们终于安静，接着一只说好吃，另外四只挨个接上，连次序都没变。",
-     "灰尘精吃完豆腐鲫鱼汤，坚持替你扫一小块地。扫着扫着，身体渐渐跟着扫帚往门口走。\n小松喊住它，它低头一看，只剩细细两条腿。\n到了门边，它把扫出的灰拢在一起，重新站好，还认真向大家道了别。"
-    ],
-    "compact": [],
-    "emitted": 3,
-    "explorer_kind": null,
-    "walker_due": false
-   },
-   "open_cost_prepaid": 70,
-   "rain_party_target_before_halving": 8,
-   "walker_due": false,
-   "special_random_rolled": true,
-   "first_arrival_ids": [
-    "holiday_octopus",
-    "mushroom_tour_group"
-   ],
-   "special_dish_order_count": 1,
-   "_last_served": {
-    "gid": "tidy_dust_spirit",
-    "scene_id": "tidy_dust_spirit_stage_2",
-    "full": true
-   },
-   "paid_ordinary_servings": 3
+   "service": null,
+   "_homeward_text": "你从洞里出来，沿山路走了一阵，才看见树隙间透出店里的灯；风灯在手里晃了晃，那几盏光却稳稳地亮着。",
+   "trip_fare": 90
   }
  },
  "inventory": {
   "ingredients": {
    "immortal_book_page": 3,
    "giant_forest_wood_curd": 8,
-   "vine_gourd": 4,
+   "vine_gourd": 6,
    "butterfly_flower_shell": 1,
-   "no_autumn_bubble": 1
+   "no_autumn_bubble": 1,
+   "cave_ceiling_honey": 2
   },
   "event_items": {
    "hand_clinging_cotton": {
@@ -557,16 +542,17 @@
     "price_unlocked": false,
     "first_day": 15,
     "first_season": "spring",
-    "encounter_count": 2,
-    "collect_count": 2,
-    "consecutive_pass_count": 0,
-    "last_collection_outcome": "collected",
-    "season_changed_since_last_encounter": 1,
+    "encounter_count": 4,
+    "collect_count": 3,
+    "consecutive_pass_count": 1,
+    "last_collection_outcome": "passed",
+    "season_changed_since_last_encounter": 0,
     "last_seen_season_index": 6,
     "season_collects": {
      "2": 1,
-     "6": 1
-    }
+     "6": 2
+    },
+    "_passed_once": true
    },
    "dawn_flesh": {
     "seen": true,
@@ -590,14 +576,15 @@
     "price_unlocked": false,
     "first_day": 15,
     "first_season": "spring",
-    "encounter_count": 1,
-    "collect_count": 1,
+    "encounter_count": 2,
+    "collect_count": 2,
     "consecutive_pass_count": 0,
     "last_collection_outcome": "collected",
-    "season_changed_since_last_encounter": 0,
-    "last_seen_season_index": 2,
+    "season_changed_since_last_encounter": 1,
+    "last_seen_season_index": 6,
     "season_collects": {
-     "2": 1
+     "2": 1,
+     "6": 1
     }
    },
    "obsidian": {
@@ -606,15 +593,15 @@
     "price_unlocked": true,
     "first_day": 15,
     "first_season": "spring",
-    "encounter_count": 2,
-    "collect_count": 2,
+    "encounter_count": 3,
+    "collect_count": 3,
     "consecutive_pass_count": 0,
     "last_collection_outcome": "collected",
-    "season_changed_since_last_encounter": 1,
+    "season_changed_since_last_encounter": 0,
     "last_seen_season_index": 6,
     "season_collects": {
      "2": 1,
-     "6": 1
+     "6": 2
     }
    },
    "moon_milk_stone": {
@@ -623,15 +610,15 @@
     "price_unlocked": true,
     "first_day": 15,
     "first_season": "spring",
-    "encounter_count": 2,
-    "collect_count": 2,
+    "encounter_count": 3,
+    "collect_count": 3,
     "consecutive_pass_count": 0,
     "last_collection_outcome": "collected",
-    "season_changed_since_last_encounter": 1,
+    "season_changed_since_last_encounter": 0,
     "last_seen_season_index": 6,
     "season_collects": {
      "2": 1,
-     "6": 1
+     "6": 2
     }
    },
    "hollow_crystal": {
@@ -640,15 +627,15 @@
     "price_unlocked": true,
     "first_day": 15,
     "first_season": "spring",
-    "encounter_count": 2,
-    "collect_count": 2,
+    "encounter_count": 3,
+    "collect_count": 3,
     "consecutive_pass_count": 0,
     "last_collection_outcome": "collected",
-    "season_changed_since_last_encounter": 1,
+    "season_changed_since_last_encounter": 0,
     "last_seen_season_index": 6,
     "season_collects": {
      "2": 1,
-     "6": 1
+     "6": 2
     }
    },
    "butterfly_flower_shell": {
@@ -930,6 +917,22 @@
     "collected": true,
     "price_unlocked": true,
     "first_day": 40,
+    "first_season": "spring",
+    "encounter_count": 1,
+    "collect_count": 1,
+    "consecutive_pass_count": 0,
+    "last_collection_outcome": "collected",
+    "season_changed_since_last_encounter": 0,
+    "last_seen_season_index": 6,
+    "season_collects": {
+     "6": 1
+    }
+   },
+   "firefly_jelly": {
+    "seen": true,
+    "collected": true,
+    "price_unlocked": false,
+    "first_day": 42,
     "first_season": "spring",
     "encounter_count": 1,
     "collect_count": 1,
@@ -1253,6 +1256,12 @@
     "absolute_day": 40,
     "season_instance_id": "6",
     "source": "successful_collection"
+   },
+   "firefly_jelly": {
+    "item_id": "firefly_jelly",
+    "absolute_day": 42,
+    "season_instance_id": "6",
+    "source": "successful_collection"
    }
   },
   "material_codex_unlocked_item_ids": [
@@ -1267,6 +1276,7 @@
    "dawn_flesh",
    "duck_stone",
    "dusk_stone",
+   "firefly_jelly",
    "fish_eye_stone",
    "giant_forest_breathing_jade_taisui",
    "giant_forest_crimson_shadow_berry",
@@ -2344,17 +2354,17 @@
   "lit_open_night_count": 25,
   "first_prompt_answered": true,
   "asked_season": "spring",
-  "oil_nights": 41,
-  "oil_paid_total": 68,
+  "oil_nights": 42,
+  "oil_paid_total": 70,
   "lit_seasons_completed": 6,
   "echo_last_morning": 41,
   "echo_pending_first": false,
   "guest_echo_season": "autumn",
   "asked_season_instance": 6,
   "asked_season_day": 37,
-  "lit_night_streak": 41,
-  "lifetime_last_night": 41,
-  "lifetime_lit_nights": 41,
+  "lit_night_streak": 42,
+  "lifetime_last_night": 42,
+  "lifetime_lit_nights": 42,
   "lifetime_milestones_done": [
    "someone_recognizes_this_lamp",
    "book_watchman_unlocked"
@@ -2368,16 +2378,10 @@
   ]
  },
  "restaurant": {
-  "open_days_since_last_exploration": 1,
-  "consecutive_open_calendar_days": 1,
-  "selected_menu_dish_ids": [
-   "spring_bamboo_shoots_with_beef",
-   "shepherds_purse_tofu_soup",
-   "sweet_fermented_rice_dumplings",
-   "broccoli_with_brown_mushrooms",
-   "tofu_crucian_carp_soup"
-  ],
-  "selected_special_dish_id": "no_autumn_bubble_skewer",
+  "open_days_since_last_exploration": 0,
+  "consecutive_open_calendar_days": 0,
+  "selected_menu_dish_ids": [],
+  "selected_special_dish_id": null,
   "today_first_arrival_used": false,
   "today_special_guest_advanced": false,
   "today_pair_encounter_used": false,
@@ -2445,11 +2449,11 @@
  },
  "collection": {
   "in_progress": false,
-  "trip_index": 16,
+  "trip_index": 17,
   "map_visit_count": {
    "buxizhou": 10,
    "giant_forest": 4,
-   "sinkhole": 2
+   "sinkhole": 3
   },
   "map_player_names": {
    "sinkhole": "斟光庭"
@@ -2457,45 +2461,45 @@
   "pre_rolled": {
    "encounters": [
     {
+     "kind": "empty",
+     "protected": false
+    },
+    {
      "kind": "item",
-     "item_id": "butterfly_flower_shell",
+     "item_id": "moon_milk_stone",
+     "protected": false
+    },
+    {
+     "kind": "item",
+     "item_id": "vine_gourd",
      "protected": false,
-     "quantity": 1
+     "quantity": 2
     },
     {
      "kind": "item",
-     "item_id": "immortal_book_page",
+     "item_id": "obsidian",
+     "protected": false
+    },
+    {
+     "kind": "item",
+     "item_id": "hollow_crystal",
+     "protected": false
+    },
+    {
+     "kind": "dual_choice",
+     "pair_id": "vine_gourd_or_ceiling_honey",
      "protected": false,
-     "quantity": 1
+     "quantities": {
+      "cave_ceiling_honey": 2
+     }
     },
     {
      "kind": "item",
-     "item_id": "pangu_stone",
+     "item_id": "firefly_jelly",
      "protected": false
     },
     {
-     "kind": "major_adventure",
-     "event_id": "buxizhou_bamboo_girl",
-     "protected": true
-    },
-    {
-     "kind": "item",
-     "item_id": "amethyst",
-     "protected": false
-    },
-    {
-     "kind": "item",
-     "item_id": "jade_horn",
-     "protected": false
-    },
-    {
-     "kind": "item",
-     "item_id": "wandering_light_silk",
-     "protected": false
-    },
-    {
-     "kind": "item",
-     "item_id": "chrysanthemum_agate",
+     "kind": "empty",
      "protected": false
     }
    ],
@@ -2503,35 +2507,35 @@
    "rabbit_information_case_id": null,
    "adventure_opening_line_id": null
   },
-  "resolved_encounters": 6,
+  "resolved_encounters": 7,
   "basket": [
    {
-    "item_id": "butterfly_flower_shell",
+    "item_id": "moon_milk_stone",
     "quantity": 1,
     "slots": 1
    },
    {
-    "item_id": "immortal_book_page",
-    "quantity": 1,
-    "slots": 1
-   },
-   {
-    "item_id": "pangu_stone",
-    "quantity": 1,
-    "slots": 1
-   },
-   {
-    "item_id": "no_autumn_bubble",
+    "item_id": "vine_gourd",
     "quantity": 2,
     "slots": 1
    },
    {
-    "item_id": "amethyst",
+    "item_id": "obsidian",
     "quantity": 1,
     "slots": 1
    },
    {
-    "item_id": "jade_horn",
+    "item_id": "hollow_crystal",
+    "quantity": 1,
+    "slots": 1
+   },
+   {
+    "item_id": "cave_ceiling_honey",
+    "quantity": 2,
+    "slots": 1
+   },
+   {
+    "item_id": "firefly_jelly",
     "quantity": 1,
     "slots": 1
    }
@@ -2540,16 +2544,17 @@
   "broadcast": {
    "last_track": "basket",
    "consecutive_silent_slots": 0,
-   "consecutive_sounding_slots": 2,
+   "consecutive_sounding_slots": 1,
    "used_copy_ids_this_trip": [
-    "不知名的水鸟贴江飞过。翅膀尖点了一下水面，涟漪扩散开来，它已经不见了。"
+    "一声鸟鸣从天窗落下来，被风拉成细线，轻轻搭在暗河上。",
+    "苔的绿像是从石头里透出来的。"
    ],
    "rare_override_used_this_trip": false
   },
   "trip_result": {
-   "sellable_junk_total_value": 93,
+   "sellable_junk_total_value": 108,
    "count": 3,
-   "unpriced_count": 0
+   "unpriced_count": 1
   },
   "wondrous_trip_days": [
    2,
@@ -2561,7 +2566,7 @@
    36,
    40
   ],
-  "major_adventure_consecutive_eligible_misses": 0,
+  "major_adventure_consecutive_eligible_misses": 1,
   "completed_major_adventure_event_ids": [
    "buxizhou_rabbit_transformation",
    "buxizhou_river_dragon_shadow",
@@ -2578,14 +2583,14 @@
    "sinkhole_explorer_sit"
   ],
   "trip_quote": {
-   "map_id": "buxizhou",
-   "fare": 50,
+   "map_id": "sinkhole",
+   "fare": 90,
    "lamp_oil_reserved": 2,
    "next_open_reserve": 70,
-   "min_cash": 122,
+   "min_cash": 162,
    "settled": true
   },
-  "_departure_copy_id": "incense_at_earth_god_shrine",
+  "_departure_copy_id": "sinkhole_departure_1",
   "_misses_before_roll": 0,
   "scene": "underwater",
   "island_seen_this_trip": false,
@@ -2594,9 +2599,9 @@
   "bonus_capacity": 0,
   "bonus_beats": 0,
   "rain_blessing_applied": false,
-  "successful_collections_this_trip": 5,
+  "successful_collections_this_trip": 6,
   "last_successful_collection_this_trip": {
-   "item_id": "jade_horn",
+   "item_id": "firefly_jelly",
    "quantity": 1,
    "basket_index": 5
   },
@@ -2668,10 +2673,11 @@
   "morning_action_regular": {
    "used": [
     "spring_shepherds_purse_wontons",
-    "spring_summer_swallow_nest"
+    "spring_summer_swallow_nest",
+    "spring_thin_door_curtain"
    ],
    "cycle": 5,
-   "last": "spring_summer_swallow_nest"
+   "last": "spring_thin_door_curtain"
   },
   "lamp_echo_lit": {
    "used": [
@@ -2728,18 +2734,20 @@
   },
   "xiao_song_appraisal": {
    "used": [
-    "0"
+    "0",
+    "2"
    ],
    "cycle": 6,
-   "last": "0"
+   "last": "2"
   },
   "lamp_non_open_night": {
    "used": [
     "lamp_non_open_seen_from_halfway",
-    "lamp_non_open_someone_passed"
+    "lamp_non_open_someone_passed",
+    "lamp_non_open_a_deng_refilled"
    ],
    "cycle": 5,
-   "last": "lamp_non_open_someone_passed"
+   "last": "lamp_non_open_a_deng_refilled"
   },
   "collection_shelf_keep": {
    "used": [
@@ -2793,10 +2801,11 @@
   "rainy_morning_hint": {
    "used": [
     "rainy_hint_xiaosong_window",
-    "rainy_hint_xiaosong_umbrella"
+    "rainy_hint_xiaosong_umbrella",
+    "rainy_hint_path_wet"
    ],
    "cycle": 6,
-   "last": "rainy_hint_xiaosong_umbrella"
+   "last": "rainy_hint_path_wet"
   },
   "_map_seasonal": {
    "autumn_scale_leaves@0": true,
@@ -3054,42 +3063,45 @@
   "exploration_departure_sinkhole": {
    "used": [
     "sinkhole_departure_4",
-    "sinkhole_departure_2"
+    "sinkhole_departure_2",
+    "sinkhole_departure_1"
    ],
    "cycle": 1,
-   "last": "sinkhole_departure_2"
+   "last": "sinkhole_departure_1"
   },
   "dusk_announcement_sinkhole": {
    "used": [
     "3",
-    "1"
+    "1",
+    "0"
    ],
    "cycle": 1,
-   "last": "1"
+   "last": "0"
   },
   "empty_encounter_sinkhole": {
    "used": [
     "3",
-    "1"
-   ],
-   "cycle": 1,
-   "last": "1"
-  },
-  "basket_full_sinkhole": {
-   "used": [
-    "3",
+    "1",
     "2"
    ],
    "cycle": 1,
    "last": "2"
   },
-  "exploration_homeward_sinkhole": {
+  "basket_full_sinkhole": {
    "used": [
-    "sinkhole_homeward_night_2",
-    "sinkhole_homeward_night_1"
+    "3",
+    "2",
+    "0"
    ],
    "cycle": 1,
-   "last": "sinkhole_homeward_night_1"
+   "last": "0"
+  },
+  "exploration_homeward_sinkhole": {
+   "used": [
+    "sinkhole_homeward_night_2"
+   ],
+   "cycle": 2,
+   "last": "sinkhole_homeward_night_2"
   },
   "compact_earth_god": {
    "used": [
@@ -3358,12 +3370,10 @@
   },
   "morning_atmosphere_spring_rainy": {
    "used": [
-    "spring_thin_rain_family_murmur",
-    "spring_window_damp_broken_necklace",
-    "spring_needle_rain_swallows"
+    "spring_thin_rain_family_murmur"
    ],
-   "cycle": 1,
-   "last": "spring_needle_rain_swallows"
+   "cycle": 2,
+   "last": "spring_thin_rain_family_murmur"
   },
   "map_seasonal_sinkhole_spring": {
    "used": [
@@ -3374,59 +3384,66 @@
   },
   "vine_gourd__collected": {
    "used": [
-    "1"
+    "1",
+    "2"
    ],
    "cycle": 1,
-   "last": "1"
+   "last": "2"
   },
   "vine_gourd_collect": {
    "used": [
-    "0"
-   ],
-   "cycle": 1,
-   "last": "0"
-  },
-  "hollow_crystal__collected": {
-   "used": [
-    "0"
-   ],
-   "cycle": 1,
-   "last": "0"
-  },
-  "hollow_crystal_collect": {
-   "used": [
-    "0"
-   ],
-   "cycle": 1,
-   "last": "0"
-  },
-  "obsidian_encounter": {
-   "used": [
+    "0",
     "1"
    ],
    "cycle": 1,
    "last": "1"
   },
-  "obsidian_collect": {
+  "hollow_crystal__collected": {
    "used": [
-    "0"
-   ],
-   "cycle": 1,
-   "last": "0"
-  },
-  "moon_milk_stone__collected": {
-   "used": [
+    "0",
     "3"
    ],
    "cycle": 1,
    "last": "3"
   },
-  "moon_milk_collect": {
+  "hollow_crystal_collect": {
    "used": [
+    "0"
+   ],
+   "cycle": 2,
+   "last": "0"
+  },
+  "obsidian_encounter": {
+   "used": [
+    "1",
     "0"
    ],
    "cycle": 1,
    "last": "0"
+  },
+  "obsidian_collect": {
+   "used": [
+    "0",
+    "2"
+   ],
+   "cycle": 1,
+   "last": "2"
+  },
+  "moon_milk_stone__collected": {
+   "used": [
+    "3",
+    "1"
+   ],
+   "cycle": 1,
+   "last": "1"
+  },
+  "moon_milk_collect": {
+   "used": [
+    "0",
+    "1"
+   ],
+   "cycle": 1,
+   "last": "1"
   },
   "morning_atmosphere_spring_not_rainy": {
    "used": [
@@ -3442,6 +3459,27 @@
    ],
    "cycle": 1,
    "last": "doll_compact_stone_on_counter"
+  },
+  "map_revisit_sinkhole": {
+   "used": [
+    "cool_silk_on_brow"
+   ],
+   "cycle": 1,
+   "last": "cool_silk_on_brow"
+  },
+  "sky_rare_sinkhole": {
+   "used": [
+    "2"
+   ],
+   "cycle": 1,
+   "last": "2"
+  },
+  "honey_collect": {
+   "used": [
+    "0"
+   ],
+   "cycle": 1,
+   "last": "0"
   }
  },
  "flags": {
@@ -3520,7 +3558,7 @@
  },
  "totals": {
   "open_day_count": 25,
-  "explore_day_count": 16,
+  "explore_day_count": 17,
   "rest_day_count": 0,
   "max_open_streak": 4,
   "guest_party_count": 126,
@@ -3531,7 +3569,7 @@
   "gift_payment_count": 16,
   "keepsake_instances_received": 17,
   "item_departures": 2,
-  "pass_count": 5,
+  "pass_count": 6,
   "forgone_junk_value": 67,
   "signature_dish_orders": 29,
   "shop_repair_spent": 1100,
@@ -5944,6 +5982,514 @@
      "guests": 6,
      "keepsakes": 2
     }
+   },
+   "6": {
+    "season_instance_id": "6",
+    "season": "spring",
+    "year": 3,
+    "content_mode": "full_game",
+    "start_day": 37,
+    "end_day": 42,
+    "coverage_start_day": 37,
+    "partial": false,
+    "baseline_complete": true,
+    "restaurant_name": "问津渡口",
+    "is_banquet_night": false,
+    "unlocked": {
+     "materials": [
+      {
+       "id": "amethyst",
+       "name": "紫水晶"
+      },
+      {
+       "id": "blind_fish",
+       "name": "盲鱼"
+      },
+      {
+       "id": "bridge_pine_resin",
+       "name": "石桥松香"
+      },
+      {
+       "id": "butterfly_flower_shell",
+       "name": "蝶花螺壳"
+      },
+      {
+       "id": "calmheart_agate",
+       "name": "澄心玛瑙"
+      },
+      {
+       "id": "cave_ceiling_honey",
+       "name": "洞顶蜜"
+      },
+      {
+       "id": "chrysanthemum_agate",
+       "name": "菊纹玛瑙"
+      },
+      {
+       "id": "cloud_jade",
+       "name": "如云如玉"
+      },
+      {
+       "id": "dawn_flesh",
+       "name": "朝颜肉"
+      },
+      {
+       "id": "duck_stone",
+       "name": "鸭子石"
+      },
+      {
+       "id": "dusk_stone",
+       "name": "黄昏石"
+      },
+      {
+       "id": "firefly_jelly",
+       "name": "流萤蜇"
+      },
+      {
+       "id": "fish_eye_stone",
+       "name": "鱼眼石"
+      },
+      {
+       "id": "giant_forest_breathing_jade_taisui",
+       "name": "息玉太岁"
+      },
+      {
+       "id": "giant_forest_crimson_shadow_berry",
+       "name": "绛影莓"
+      },
+      {
+       "id": "giant_forest_empty_sleep_molt",
+       "name": "空眠蜕"
+      },
+      {
+       "id": "giant_forest_flowing_grain_wood",
+       "name": "流纹木"
+      },
+      {
+       "id": "giant_forest_frost_comb_antler",
+       "name": "霜梳角"
+      },
+      {
+       "id": "giant_forest_headwind_fur",
+       "name": "逆风绒"
+      },
+      {
+       "id": "giant_forest_jade_gnarled_knot",
+       "name": "虬玉结"
+      },
+      {
+       "id": "giant_forest_lingering_daylight_wood",
+       "name": "余昼木"
+      },
+      {
+       "id": "giant_forest_tiny_forest_hollow",
+       "name": "寸林筒"
+      },
+      {
+       "id": "giant_forest_wandering_rainbow_wood",
+       "name": "游虹木"
+      },
+      {
+       "id": "giant_forest_wood_curd",
+       "name": "木酪"
+      },
+      {
+       "id": "giant_forest_wood_silk",
+       "name": "木绢"
+      },
+      {
+       "id": "hollow_crystal",
+       "name": "空心晶"
+      },
+      {
+       "id": "immortal_book_page",
+       "name": "仙人书"
+      },
+      {
+       "id": "ink_amber",
+       "name": "墨珀"
+      },
+      {
+       "id": "jade_horn",
+       "name": "玉犄"
+      },
+      {
+       "id": "jade_immortal_scale",
+       "name": "碧中仙鳞片"
+      },
+      {
+       "id": "moon_milk_stone",
+       "name": "月乳石"
+      },
+      {
+       "id": "night_spike_fruit",
+       "name": "刺夜球"
+      },
+      {
+       "id": "no_autumn_bubble",
+       "name": "不秋泡泡"
+      },
+      {
+       "id": "obsidian",
+       "name": "黑曜石"
+      },
+      {
+       "id": "pangu_stone",
+       "name": "盘古石"
+      },
+      {
+       "id": "quicksand_chalcedony",
+       "name": "流沙玉髓"
+      },
+      {
+       "id": "rain_mushroom",
+       "name": "雨菇"
+      },
+      {
+       "id": "river_map_bone",
+       "name": "江纹骨"
+      },
+      {
+       "id": "stranger_flesh",
+       "name": "生人肉"
+      },
+      {
+       "id": "vine_gourd",
+       "name": "藤瓜"
+      },
+      {
+       "id": "wandering_light_silk",
+       "name": "游光丝"
+      },
+      {
+       "id": "water_script_stone",
+       "name": "水文石"
+      },
+      {
+       "id": "wild_konjac",
+       "name": "野魔芋"
+      }
+     ],
+     "recipes": [
+      {
+       "id": "ordinary:dongpo_pork",
+       "name": "东坡肉"
+      },
+      {
+       "id": "ordinary:lotus_root_pork_rib_soup",
+       "name": "莲藕排骨汤"
+      },
+      {
+       "id": "ordinary:nanjing_salted_duck",
+       "name": "盐水鸭"
+      },
+      {
+       "id": "ordinary:osmanthus_yam_sticks",
+       "name": "桂花山药条"
+      },
+      {
+       "id": "ordinary:roast_meat",
+       "name": "烤肉"
+      },
+      {
+       "id": "ordinary:tofu_crucian_carp_soup",
+       "name": "豆腐鲫鱼汤"
+      },
+      {
+       "id": "special:honey_glazed_ham",
+       "name": "仙人酿蜜汁火方"
+      },
+      {
+       "id": "special:mushroom_cloud_soup",
+       "name": "菇云碧布汤"
+      },
+      {
+       "id": "special:no_autumn_bubble_skewer",
+       "name": "不秋泡泡下酒"
+      },
+      {
+       "id": "special:researched_dish_008",
+       "name": "云里藏月"
+      },
+      {
+       "id": "special:researched_dish_013",
+       "name": "绛影凝酪"
+      },
+      {
+       "id": "special:researched_dish_023",
+       "name": "蜜渍绛影"
+      },
+      {
+       "id": "special:way_home",
+       "name": "归路"
+      }
+     ],
+     "guests": [
+      {
+       "id": "guests:abandoned_doll",
+       "name": "被丢弃的玩偶"
+      },
+      {
+       "id": "guests:book_watchman",
+       "name": "带着梆子的打更人"
+      },
+      {
+       "id": "guests:chess_old_men",
+       "name": "两个下棋的老头"
+      },
+      {
+       "id": "guests:cold_war_sisters",
+       "name": "正在冷战的姐妹"
+      },
+      {
+       "id": "guests:earth_god",
+       "name": "土地爷"
+      },
+      {
+       "id": "guests:flower_spirit_pair",
+       "name": "两位花精姑娘"
+      },
+      {
+       "id": "guests:gift_shop_clerk",
+       "name": "替别人选礼物的店员"
+      },
+      {
+       "id": "guests:hiking_couple",
+       "name": "爬山的情侣"
+      },
+      {
+       "id": "guests:hiking_four_friends",
+       "name": "一起爬山的四个女生"
+      },
+      {
+       "id": "guests:hive_buying_delegates",
+       "name": "三位蜂巢采购员"
+      },
+      {
+       "id": "guests:holiday_octopus",
+       "name": "休假上岸的章鱼"
+      },
+      {
+       "id": "guests:house_carrying_snails",
+       "name": "背房子的蜗牛夫妻"
+      },
+      {
+       "id": "guests:laptop_hiker",
+       "name": "背电脑的上班族"
+      },
+      {
+       "id": "guests:mole_family",
+       "name": "鼹鼠一家子"
+      },
+      {
+       "id": "guests:mountain_road_workers",
+       "name": "三位修山路的工人"
+      },
+      {
+       "id": "guests:mushroom_tour_group",
+       "name": "蘑菇旅行团"
+      },
+      {
+       "id": "guests:new_primary_teacher",
+       "name": "山下小学的新老师"
+      },
+      {
+       "id": "guests:night_shift_nurse",
+       "name": "刚下夜班的护士"
+      },
+      {
+       "id": "guests:odd_eyed_cat_grandmother",
+       "name": "鸳鸯眼的猫奶奶"
+      },
+      {
+       "id": "guests:old_farmer",
+       "name": "老农夫"
+      },
+      {
+       "id": "guests:peddler",
+       "name": "货郎"
+      },
+      {
+       "id": "guests:person_from_river",
+       "name": "从江里来的人"
+      },
+      {
+       "id": "guests:plein_air_students",
+       "name": "写生的学生"
+      },
+      {
+       "id": "guests:radish_spirit",
+       "name": "萝卜精"
+      },
+      {
+       "id": "guests:retired_harmonica_learner",
+       "name": "学口琴的退休叔叔"
+      },
+      {
+       "id": "guests:retired_veteran",
+       "name": "退伍的老兵"
+      },
+      {
+       "id": "guests:rookie_mountain_courier",
+       "name": "新手快递员"
+      },
+      {
+       "id": "guests:song_dynasty_traveler",
+       "name": "宋朝穿越者"
+      },
+      {
+       "id": "guests:stone_person",
+       "name": "石头人"
+      },
+      {
+       "id": "guests:taoist",
+       "name": "道士"
+      },
+      {
+       "id": "guests:teapot_and_teacup",
+       "name": "茶壶精和茶杯精"
+      },
+      {
+       "id": "guests:tidy_dust_spirit",
+       "name": "爱干净的灰尘精"
+      },
+      {
+       "id": "guests:touring_opera_actor",
+       "name": "赶场的地方戏演员"
+      },
+      {
+       "id": "guests:unsuccessful_blind_date_friends",
+       "name": "相亲的饭搭子"
+      },
+      {
+       "id": "guests:woman_clock_repairer",
+       "name": "修钟表的女人"
+      },
+      {
+       "id": "guests:wrong_door_mountain_spirit",
+       "name": "走错门的山鬼"
+      },
+      {
+       "id": "special_guests:fox_guest",
+       "name": "戴斗笠的狐狸"
+      },
+      {
+       "id": "special_guests:ji_chun",
+       "name": "寄春"
+      },
+      {
+       "id": "special_guests:lonely_mineralogist",
+       "name": "孤独的矿物学家"
+      },
+      {
+       "id": "special_guests:sinkhole_explorer",
+       "name": "探险家"
+      },
+      {
+       "id": "special_guests:smiling_mathematician",
+       "name": "笑呵呵的数学家"
+      }
+     ],
+     "keepsakes": [
+      {
+       "id": "doll_gray_stone",
+       "name": "灰石头"
+      },
+      {
+       "id": "fox_green_vine_hat",
+       "name": "青藤斗笠"
+      },
+      {
+       "id": "mineralogist_mica_bookmark",
+       "name": "云母书签"
+      },
+      {
+       "id": "mineralogist_sunset_agate",
+       "name": "不系洲日落玛瑙"
+      },
+      {
+       "id": "mole_pinecone",
+       "name": "松果"
+      },
+      {
+       "id": "radish_seed",
+       "name": "萝卜籽"
+      },
+      {
+       "id": "students_forgotten_drawing_board",
+       "name": "忘在墙边的画板"
+      }
+     ]
+    },
+    "new": {
+     "materials": [
+      {
+       "id": "blind_fish",
+       "name": "盲鱼"
+      },
+      {
+       "id": "firefly_jelly",
+       "name": "流萤蜇"
+      },
+      {
+       "id": "pangu_stone",
+       "name": "盘古石"
+      },
+      {
+       "id": "stranger_flesh",
+       "name": "生人肉"
+      },
+      {
+       "id": "wild_konjac",
+       "name": "野魔芋"
+      }
+     ],
+     "recipes": [],
+     "guests": [
+      {
+       "id": "guests:gift_shop_clerk",
+       "name": "替别人选礼物的店员"
+      },
+      {
+       "id": "guests:holiday_octopus",
+       "name": "休假上岸的章鱼"
+      },
+      {
+       "id": "guests:laptop_hiker",
+       "name": "背电脑的上班族"
+      },
+      {
+       "id": "guests:mushroom_tour_group",
+       "name": "蘑菇旅行团"
+      },
+      {
+       "id": "guests:tidy_dust_spirit",
+       "name": "爱干净的灰尘精"
+      },
+      {
+       "id": "special_guests:sinkhole_explorer",
+       "name": "探险家"
+      }
+     ],
+     "keepsakes": [
+      {
+       "id": "doll_gray_stone",
+       "name": "灰石头"
+      }
+     ]
+    },
+    "counts": {
+     "materials": 43,
+     "recipes": 13,
+     "guests": 41,
+     "keepsakes": 7
+    },
+    "new_counts": {
+     "materials": 5,
+     "recipes": 0,
+     "guests": 6,
+     "keepsakes": 1
+    }
    }
   },
   "current": {
@@ -6079,7 +6625,8 @@
    "2",
    "3",
    "4",
-   "5"
+   "5",
+   "6"
   ],
   "open": null,
   "first_intro_seen": true,
@@ -6354,7 +6901,8 @@
    "2",
    "3",
    "4",
-   "5"
+   "5",
+   "6"
   ],
   "reports": {
    "0": "【秋末·图鉴小结】\n以下为完整图鉴的累计图鉴进度。\n不系洲物资：已解锁12/21种，未解锁9种。（本季新增12）\n特殊菜品：已解锁2/86道，未解锁84道。（本季新增2）\n正式好菜：已解锁1/38道，未解锁37道。\n平平无奇：已解锁0/25道，未解锁25道。\n厨房灾难：已解锁1/23道，未解锁22道。\n客人图鉴：已解锁10/61位／组，未解锁51位／组。（本季新增10）",
@@ -6362,7 +6910,8 @@
    "2": "【春末·图鉴小结】\n以下为完整图鉴的累计图鉴进度。\n不系洲物资：已解锁17/21种，未解锁4种。（本季新增3）\n斟光庭物资：已解锁6/26种，未解锁20种。（本季新增6）\n巨木森林物资：已解锁6/22种，未解锁16种。（本季新增6）\n特殊菜品：已解锁5/86道，未解锁81道。（本季新增2）\n正式好菜：已解锁4/38道，未解锁34道。\n平平无奇：已解锁0/25道，未解锁25道。\n厨房灾难：已解锁1/23道，未解锁22道。\n客人图鉴：已解锁18/61位／组，未解锁43位／组。（本季新增3）",
    "3": "【夏末·图鉴小结】\n以下为完整图鉴的累计图鉴进度。\n不系洲物资：已解锁20/21种，未解锁1种。（本季新增3）\n斟光庭物资：已解锁6/26种，未解锁20种。\n巨木森林物资：已解锁7/22种，未解锁15种。（本季新增1）\n特殊菜品：已解锁7/86道，未解锁79道。（本季新增2）\n正式好菜：已解锁6/38道，未解锁32道。\n平平无奇：已解锁0/25道，未解锁25道。\n厨房灾难：已解锁1/23道，未解锁22道。\n客人图鉴：已解锁23/61位／组，未解锁38位／组。（本季新增5）",
    "4": "【秋末·图鉴小结】\n以下为完整图鉴的累计图鉴进度。\n不系洲物资：已解锁20/21种，未解锁1种。\n斟光庭物资：已解锁6/26种，未解锁20种。\n巨木森林物资：已解锁7/22种，未解锁15种。\n特殊菜品：已解锁7/86道，未解锁79道。\n正式好菜：已解锁6/38道，未解锁32道。\n平平无奇：已解锁0/25道，未解锁25道。\n厨房灾难：已解锁1/23道，未解锁22道。\n客人图鉴：已解锁29/61位／组，未解锁32位／组。（本季新增6）",
-   "5": "【冬末·图鉴小结】\n以下为完整图鉴的累计图鉴进度。\n不系洲物资：已解锁20/21种，未解锁1种。\n斟光庭物资：已解锁6/26种，未解锁20种。\n巨木森林物资：已解锁12/22种，未解锁10种。（本季新增5）\n特殊菜品：已解锁7/86道，未解锁79道。\n正式好菜：已解锁6/38道，未解锁32道。\n平平无奇：已解锁0/25道，未解锁25道。\n厨房灾难：已解锁1/23道，未解锁22道。\n客人图鉴：已解锁35/61位／组，未解锁26位／组。（本季新增6）"
+   "5": "【冬末·图鉴小结】\n以下为完整图鉴的累计图鉴进度。\n不系洲物资：已解锁20/21种，未解锁1种。\n斟光庭物资：已解锁6/26种，未解锁20种。\n巨木森林物资：已解锁12/22种，未解锁10种。（本季新增5）\n特殊菜品：已解锁7/86道，未解锁79道。\n正式好菜：已解锁6/38道，未解锁32道。\n平平无奇：已解锁0/25道，未解锁25道。\n厨房灾难：已解锁1/23道，未解锁22道。\n客人图鉴：已解锁35/61位／组，未解锁26位／组。（本季新增6）",
+   "6": "【春末·图鉴小结】\n以下为完整图鉴的累计图鉴进度。\n不系洲物资：已解锁21/21种，未解锁0种。（本季新增1）\n斟光庭物资：已解锁10/26种，未解锁16种。（本季新增4）\n巨木森林物资：已解锁12/22种，未解锁10种。\n特殊菜品：已解锁8/86道，未解锁78道。（本季新增1）\n正式好菜：已解锁6/38道，未解锁32道。\n平平无奇：已解锁0/25道，未解锁25道。\n厨房灾难：已解锁2/23道，未解锁21道。\n客人图鉴：已解锁41/61位／组，未解锁20位／组。（本季新增6）"
   }
  },
  "menu_variety": {
@@ -6494,7 +7043,8 @@
    "34": null,
    "36": null,
    "38": null,
-   "40": null
+   "40": null,
+   "42": null
   },
   "bootstrap_done": true
  },
@@ -6604,7 +7154,7 @@
     "cooked": true
    }
   },
-  "trial_day": 41,
+  "trial_day": 42,
   "trials_used": 0,
   "prompted_pair_ids": [
    "pair_001",
@@ -6642,9 +7192,9 @@
  },
  "status_snapshot": {
   "lines": {
-   "库存": "蝶花螺壳×1、木酪×8、仙人书×3、不秋泡泡×1、藤瓜×4、鸭子石（留着）",
+   "库存": "蝶花螺壳×1、洞顶蜜×2、木酪×8、仙人书×3、不秋泡泡×1、藤瓜×6、鸭子石（留着）",
    "博古架：": "博古架：水文石、江纹骨、鸭子石（3/5）",
-   "地图：": "不系洲",
+   "地图：": "斟光庭",
    "店面：": "店面：已修好3/8处"
   }
  },
